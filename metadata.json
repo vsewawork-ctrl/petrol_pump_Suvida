@@ -1,0 +1,6 @@
+{
+  "name": "Phatkeshwori daily ledger",
+  "description": "Daily accounting book ledger for fuel stores balancing cash, bank transactions and nozzle readings across cascading days",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

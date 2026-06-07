@@ -1,0 +1,4656 @@
+{
+  "debtors": [
+    "2246 Vehicles",
+    "3G Crusher",
+    "6838 Saila",
+    "974 Vehicles",
+    "Aarthi",
+    "Aarthik Sahakari",
+    "Akela JV",
+    "Arun Maharjan",
+    "Ashok Tamang",
+    "Babu Krishna",
+    "Bajra Guru- Dawa Construction Pvt Ltd",
+    "Balkrishna",
+    "Basu Dev Dahal- Debtor",
+    "Basu Lamsal  (Nava Jyoti Crusher)",
+    "Bhagwati Mine",
+    "Bhanja(8307)",
+    "Bhim Lama",
+    "Bhumlu Gaupalika",
+    "Bijay Parajuli(4294)",
+    "Bijaya Hokshe",
+    "Bikram",
+    "Bindabasini Suppliers",
+    "Binod(2807)",
+    "Bir B",
+    "Birash 796",
+    "Bishal Dolalghat",
+    "Bramayani  Eta Udhyod",
+    "Champeshwori Nirman Sewa Pvt Ltd",
+    "Chautara Malpot Karyalaya",
+    "Chin Bahadur",
+    "Daduwa Kancha",
+    "Dakshinkali Itta Udhyog Pvt. Ltd.",
+    "Dek Bd Kunwar",
+    "Dev Singh",
+    "Dhandhoj Lama",
+    "Dhawa Lama",
+    "Dhiraj Gc",
+    "Dipen Thapa",
+    "Doleshwor Nirman",
+    "Dulaleshwor Club",
+    "Durga Chaulagain",
+    "Ganesh Karki - Staff",
+    "Ganga Indrawti Crusher Udhyog Pvt Ltd",
+    "Gauri Kaji",
+    "Gaurishankar Khanij Udhyog Pvt. Ltd",
+    "Govinda Giri",
+    "Haldetar Shyam",
+    "Hanuman Construction",
+    "Hari Krishna Parajuli",
+    "Hari Lama- Debtor",
+    "Hari Tamang",
+    "Helambu Gaupalika",
+    "Indrawati Baluwa",
+    "Indreni School",
+    "Insurance",
+    "Jaldevi",
+    "Jenerator Fuel Exp.",
+    "Joglal Shrestha",
+    "Kalika - Pacific Engineering Co. Pvt. Ltd.",
+    "Kamakhya Oil Stores",
+    "Koshipari (6143)",
+    "Krishna Lama",
+    "Krishna Pakhrin",
+    "Kumar Bhattrai",
+    "Kumar Parajuli",
+    "Lama Crusher- Melamchi A Cone Crusher Aggregate Pvt",
+    "Lama Nirman Suppliers Pvt. Ltd.",
+    "Lami Dada Bikki",
+    "Madan Nepal",
+    "Madhab Neupane",
+    "Man Dhoj",
+    "Mandan Deupur Nagarpalika",
+    "Mel Kancha",
+    "Melamchi A Cone Crusher",
+    "Melamchi Indrawati Hume Pipe Udhyog",
+    "Min Bahadur Basnet",
+    "Moving Debtor",
+    "Nepal Nirman Crusher Udhyog Pvt. Ltd.",
+    "Nidhi Shakti Pvt.Ltd",
+    "Nilgiri",
+    "Nima Lama",
+    "Non Moving Debtor",
+    "Out of Vehicles",
+    "Palanchowk Itta Bhatta",
+    "Palanchowk Pitch",
+    "Palanchwok Samiti",
+    "Palchowkimai Roda Dhunga Pvt Ltd",
+    "Partner A/C",
+    "Peps",
+    "Pepsi",
+    "Prem",
+    "Prem  Lama",
+    "R&R Samay JV",
+    "Rajan Shiwakoti",
+    "Rajesh Neupane",
+    "Rajkumar",
+    "Ram Hari",
+    "Ram Prasad Sapkota",
+    "Ramesh Giri",
+    "Ramesh(7353)",
+    "Ravi Lama",
+    "Rio Bari",
+    "Rs Nirman",
+    "Sahil Srivastava",
+    "Salik",
+    "Salik Ram (2510)",
+    "Samakoshi Depo",
+    "Samir Hamal",
+    "Samir Lama",
+    "Sandip Awale",
+    "Sange",
+    "Sange Lama",
+    "Sanup (3805)",
+    "Saroj Lama",
+    "Saroj Melamchi",
+    "Sher Construction",
+    "Shera Construction",
+    "Shib chaulagai",
+    "Shiv Chaulagain",
+    "Shree AV and N Construction",
+    "Shrestha Construction- Shrestha Raman Lumbini JV",
+    "Silame",
+    "Siri Dai",
+    "Sudarsan Giri",
+    "Sukbir Tamang",
+    "Suman Karki",
+    "Suvida Sewa",
+    "Tanker Collection",
+    "Tara Dai",
+    "Tara Dai Dm",
+    "Tilak Lama(4303)",
+    "Tinkune",
+    "Topten Lama",
+    "Tribeni Brahamyani",
+    "Tribeni Infra International Pvt. Ltd.",
+    "Tribeni Trading & Suppliers",
+    "Tuk Prasad - Three Dimensional Builders",
+    "Tuk Prasad Cash",
+    "Tukprasad Neupane ",
+    "Udab Gautam",
+    "Unique",
+    "Valley School Panchkhal",
+    "Vittartha Sewa Fuel",
+    "Vittartha Sewa Pvt. Ltd.",
+    "Worldlink Net",
+    "Yadav Thakuri",
+    "gAURI"
+  ],
+  "nozzles": [
+    {
+      "id": "Petrol I",
+      "open": 1329536,
+      "close": 1330013.03,
+      "isDraftUnedited": false
+    },
+    {
+      "id": "Petrol II",
+      "open": 1782763,
+      "close": 1783478.55,
+      "isDraftUnedited": false
+    },
+    {
+      "id": "Diesel I",
+      "open": 930655,
+      "close": 931345.25,
+      "isDraftUnedited": false
+    },
+    {
+      "id": "Diesel II",
+      "open": 6902969,
+      "close": 6904694.63,
+      "isDraftUnedited": false
+    },
+    {
+      "id": "Diesel III",
+      "open": 4935611,
+      "close": 4936646.38,
+      "isDraftUnedited": false
+    }
+  ],
+  "deposits": [],
+  "purchases": [
+    {
+      "date": "2026-05-15",
+      "amount": 2,
+      "dieselLitres": 9000,
+      "petrolLitres": 3000
+    },
+    {
+      "date": "2026-05-18",
+      "amount": 2,
+      "dieselLitres": 15991,
+      "petrolLitres": 12000
+    },
+    {
+      "date": "2026-05-19",
+      "amount": 1,
+      "dieselLitres": 24000,
+      "petrolLitres": 0
+    },
+    {
+      "date": "2026-05-20",
+      "amount": 1,
+      "dieselLitres": 23931,
+      "petrolLitres": 0
+    },
+    {
+      "date": "2026-05-22",
+      "amount": 2,
+      "dieselLitres": 7982,
+      "petrolLitres": 12000
+    },
+    {
+      "date": "2026-05-25",
+      "amount": 1,
+      "dieselLitres": 12000,
+      "petrolLitres": 0
+    },
+    {
+      "date": "2026-14-05",
+      "amount": 2626164.93,
+      "dieselLitres": 12000,
+      "petrolLitres": 0
+    },
+    {
+      "date": "2026-05-14",
+      "amount": 2626164.93,
+      "dieselLitres": 12000,
+      "petrolLitres": 0
+    },
+    {
+      "date": "2026-05-26",
+      "amount": 1,
+      "dieselLitres": 24000,
+      "petrolLitres": 0
+    },
+    {
+      "date": "2026-05-27",
+      "amount": 1,
+      "dieselLitres": 0,
+      "petrolLitres": 12000
+    },
+    {
+      "date": "2026-05-28",
+      "amount": 1,
+      "dieselLitres": 12000,
+      "petrolLitres": 0
+    },
+    {
+      "date": "2026-06-01",
+      "amount": 2,
+      "dieselLitres": 12000,
+      "petrolLitres": 12000
+    }
+  ],
+  "_updatedAt": "2026-06-05T06:46:30.273Z",
+  "dayConfigs": {
+    "2026-05-14": {
+      "date": "2026-05-14",
+      "dieselRate": 226.3,
+      "petrolRate": 218.3,
+      "outDieselLtr": 0,
+      "outPetrolLtr": 0
+    },
+    "2026-05-15": {
+      "date": "2026-05-15",
+      "dieselRate": 226.3,
+      "petrolRate": 218.3,
+      "outDieselLtr": 0,
+      "outPetrolLtr": 0
+    },
+    "2026-05-16": {
+      "date": "2026-05-16",
+      "dieselRate": 226.3,
+      "petrolRate": 218.3,
+      "outDieselLtr": 0,
+      "outPetrolLtr": 0
+    },
+    "2026-05-17": {
+      "date": "2026-05-17",
+      "dieselRate": 226.3,
+      "petrolRate": 218.3,
+      "outDieselLtr": 0,
+      "outPetrolLtr": 0
+    },
+    "2026-05-18": {
+      "date": "2026-05-18",
+      "dieselRate": 226.3,
+      "petrolRate": 218.3,
+      "outDieselLtr": 0,
+      "outPetrolLtr": 0
+    },
+    "2026-05-19": {
+      "date": "2026-05-19",
+      "dieselRate": 226.3,
+      "petrolRate": 218.3,
+      "outDieselLtr": 0,
+      "outPetrolLtr": 0
+    },
+    "2026-05-20": {
+      "date": "2026-05-20",
+      "dieselRate": 226.3,
+      "petrolRate": 218.3,
+      "outDieselLtr": 0,
+      "outPetrolLtr": 0
+    },
+    "2026-05-21": {
+      "date": "2026-05-21",
+      "dieselRate": 226.3,
+      "petrolRate": 218.3,
+      "outDieselLtr": 0,
+      "outPetrolLtr": 0
+    },
+    "2026-05-22": {
+      "date": "2026-05-22",
+      "dieselRate": 226.3,
+      "petrolRate": 218.3,
+      "outDieselLtr": 0,
+      "outPetrolLtr": 0
+    },
+    "2026-05-23": {
+      "date": "2026-05-23",
+      "dieselRate": 208.3,
+      "petrolRate": 220.3,
+      "outDieselLtr": 0,
+      "outPetrolLtr": 0
+    },
+    "2026-05-24": {
+      "date": "2026-05-24",
+      "dieselRate": 226.3,
+      "petrolRate": 218.3,
+      "outDieselLtr": 0,
+      "outPetrolLtr": 0
+    },
+    "2026-05-25": {
+      "date": "2026-05-25",
+      "dieselRate": 226.3,
+      "petrolRate": 218.3,
+      "outDieselLtr": 0,
+      "outPetrolLtr": 0
+    },
+    "2026-05-26": {
+      "date": "2026-05-26",
+      "dieselRate": 226.3,
+      "petrolRate": 218.3,
+      "outDieselLtr": 0,
+      "outPetrolLtr": 0
+    },
+    "2026-05-27": {
+      "date": "2026-05-27",
+      "dieselRate": 226.3,
+      "petrolRate": 218.3,
+      "outDieselLtr": 0,
+      "outPetrolLtr": 0
+    },
+    "2026-05-28": {
+      "date": "2026-05-28",
+      "dieselRate": 226.3,
+      "petrolRate": 218.3,
+      "outDieselLtr": 0,
+      "outPetrolLtr": 0
+    },
+    "2026-05-29": {
+      "date": "2026-05-29",
+      "dieselRate": 226.3,
+      "petrolRate": 218.3,
+      "outDieselLtr": 0,
+      "outPetrolLtr": 0
+    },
+    "2026-05-30": {
+      "date": "2026-05-30",
+      "dieselRate": 226.3,
+      "petrolRate": 218.3,
+      "outDieselLtr": 0,
+      "outPetrolLtr": 0
+    },
+    "2026-05-31": {
+      "date": "2026-05-31",
+      "dieselRate": 226.3,
+      "petrolRate": 218.3,
+      "outDieselLtr": 0,
+      "outPetrolLtr": 0
+    },
+    "2026-06-01": {
+      "date": "2026-06-01",
+      "dieselRate": 226.3,
+      "petrolRate": 218.3,
+      "outDieselLtr": 0,
+      "outPetrolLtr": 0
+    },
+    "2026-06-02": {
+      "date": "2026-06-02",
+      "dieselRate": 208.3,
+      "petrolRate": 220.3,
+      "outDieselLtr": 0,
+      "outPetrolLtr": 0
+    },
+    "2026-06-03": {
+      "date": "2026-06-03",
+      "dieselRate": 208.3,
+      "petrolRate": 220.3,
+      "outDieselLtr": 2520.4,
+      "outPetrolLtr": 794.37
+    },
+    "2026-06-05": {
+      "date": "2026-06-05",
+      "dieselRate": 208.3,
+      "petrolRate": 220.3,
+      "outDieselLtr": 0,
+      "outPetrolLtr": 0
+    },
+    "2026-06-06": {
+      "date": "2026-06-06",
+      "dieselRate": 208.3,
+      "petrolRate": 220.3,
+      "outDieselLtr": 2520.4,
+      "outPetrolLtr": 794.37
+    }
+  },
+  "postedDays": [
+    {
+      "date": "2026-05-14",
+      "charges": [
+        {
+          "desc": "Bank Charge",
+          "amount": 1620
+        }
+      ],
+      "nozzles": [
+        {
+          "id": "Petrol I",
+          "open": 1328664,
+          "close": 1329536,
+          "isDraftUnedited": false
+        },
+        {
+          "id": "Petrol II",
+          "open": 1780996,
+          "close": 1782763,
+          "isDraftUnedited": false
+        },
+        {
+          "id": "Diesel I",
+          "open": 925719,
+          "close": 930655,
+          "isDraftUnedited": false
+        },
+        {
+          "id": "Diesel II",
+          "open": 6901885,
+          "close": 6902969,
+          "isDraftUnedited": false
+        },
+        {
+          "id": "Diesel III",
+          "open": 4932858,
+          "close": 4935611,
+          "isDraftUnedited": false
+        }
+      ],
+      "deposits": [
+        {
+          "desc": "Deposit",
+          "amount": 2315501.94
+        }
+      ],
+      "purchases": [
+        {
+          "date": "2026-05-14",
+          "amount": 2626164.93,
+          "dieselLitres": 12000,
+          "petrolLitres": 0
+        }
+      ],
+      "dieselRate": 226.3,
+      "petrolRate": 218.3,
+      "closingBank": 738999.5699999998,
+      "closingCash": 651690.52,
+      "nocPayments": [],
+      "openingBank": 1246117.63,
+      "openingCash": 963179.96,
+      "withdrawals": [
+        {
+          "desc": "NOC",
+          "amount": 195000
+        },
+        {
+          "desc": "NOC",
+          "amount": 2626000
+        }
+      ],
+      "outDieselLtr": 0,
+      "outPetrolLtr": 0
+    },
+    {
+      "date": "2026-05-15",
+      "charges": [],
+      "nozzles": [
+        {
+          "id": "Petrol I",
+          "open": 1329536,
+          "close": 1329536,
+          "isDraftUnedited": true
+        },
+        {
+          "id": "Petrol II",
+          "open": 1782763,
+          "close": 1782763,
+          "isDraftUnedited": true
+        },
+        {
+          "id": "Diesel I",
+          "open": 930655,
+          "close": 930655,
+          "isDraftUnedited": true
+        },
+        {
+          "id": "Diesel II",
+          "open": 6902969,
+          "close": 6902969,
+          "isDraftUnedited": true
+        },
+        {
+          "id": "Diesel III",
+          "open": 4935611,
+          "close": 4935611,
+          "isDraftUnedited": true
+        }
+      ],
+      "deposits": [],
+      "purchases": [
+        {
+          "date": "2026-05-15",
+          "amount": 2,
+          "dieselLitres": 9000,
+          "petrolLitres": 3000
+        }
+      ],
+      "dieselRate": 226.3,
+      "petrolRate": 218.3,
+      "closingBank": 738999.5699999998,
+      "closingCash": 1469474.9719999656,
+      "nocPayments": [],
+      "openingBank": 738999.5699999998,
+      "openingCash": 651690.52,
+      "withdrawals": [],
+      "outDieselLtr": 0,
+      "outPetrolLtr": 0
+    },
+    {
+      "date": "2026-05-17",
+      "charges": [],
+      "nozzles": [
+        {
+          "id": "Petrol I",
+          "open": 1329536,
+          "close": 1329536,
+          "isDraftUnedited": true
+        },
+        {
+          "id": "Petrol II",
+          "open": 1782763,
+          "close": 1782763,
+          "isDraftUnedited": true
+        },
+        {
+          "id": "Diesel I",
+          "open": 930655,
+          "close": 930655,
+          "isDraftUnedited": true
+        },
+        {
+          "id": "Diesel II",
+          "open": 6902969,
+          "close": 6902969,
+          "isDraftUnedited": true
+        },
+        {
+          "id": "Diesel III",
+          "open": 4935611,
+          "close": 4935611,
+          "isDraftUnedited": true
+        }
+      ],
+      "deposits": [],
+      "purchases": [],
+      "dieselRate": 226.3,
+      "petrolRate": 218.3,
+      "closingBank": 0,
+      "closingCash": 0,
+      "nocPayments": [],
+      "openingBank": 0,
+      "openingCash": 0,
+      "withdrawals": [],
+      "outDieselLtr": 0,
+      "outPetrolLtr": 0
+    },
+    {
+      "date": "2026-05-18",
+      "charges": [],
+      "nozzles": [
+        {
+          "id": "Petrol I",
+          "open": 1329536,
+          "close": 1329536,
+          "isDraftUnedited": true
+        },
+        {
+          "id": "Petrol II",
+          "open": 1782763,
+          "close": 1782763,
+          "isDraftUnedited": true
+        },
+        {
+          "id": "Diesel I",
+          "open": 930655,
+          "close": 930655,
+          "isDraftUnedited": true
+        },
+        {
+          "id": "Diesel II",
+          "open": 6902969,
+          "close": 6902969,
+          "isDraftUnedited": true
+        },
+        {
+          "id": "Diesel III",
+          "open": 4935611,
+          "close": 4935611,
+          "isDraftUnedited": true
+        }
+      ],
+      "deposits": [],
+      "purchases": [
+        {
+          "date": "2026-05-18",
+          "amount": 2,
+          "dieselLitres": 15991,
+          "petrolLitres": 12000
+        }
+      ],
+      "dieselRate": 226.3,
+      "petrolRate": 218.3,
+      "closingBank": 0,
+      "closingCash": 0,
+      "nocPayments": [],
+      "openingBank": 0,
+      "openingCash": 0,
+      "withdrawals": [],
+      "outDieselLtr": 0,
+      "outPetrolLtr": 0
+    },
+    {
+      "date": "2026-05-19",
+      "charges": [],
+      "nozzles": [
+        {
+          "id": "Petrol I",
+          "open": 1329536,
+          "close": 1329536,
+          "isDraftUnedited": true
+        },
+        {
+          "id": "Petrol II",
+          "open": 1782763,
+          "close": 1782763,
+          "isDraftUnedited": true
+        },
+        {
+          "id": "Diesel I",
+          "open": 930655,
+          "close": 930655,
+          "isDraftUnedited": true
+        },
+        {
+          "id": "Diesel II",
+          "open": 6902969,
+          "close": 6902969,
+          "isDraftUnedited": true
+        },
+        {
+          "id": "Diesel III",
+          "open": 4935611,
+          "close": 4935611,
+          "isDraftUnedited": true
+        }
+      ],
+      "deposits": [],
+      "purchases": [
+        {
+          "date": "2026-05-19",
+          "amount": 1,
+          "dieselLitres": 24000,
+          "petrolLitres": 0
+        }
+      ],
+      "dieselRate": 226.3,
+      "petrolRate": 218.3,
+      "closingBank": 0,
+      "closingCash": 0,
+      "nocPayments": [],
+      "openingBank": 0,
+      "openingCash": 0,
+      "withdrawals": [],
+      "outDieselLtr": 0,
+      "outPetrolLtr": 0
+    },
+    {
+      "date": "2026-05-20",
+      "charges": [],
+      "nozzles": [
+        {
+          "id": "Petrol I",
+          "open": 1329536,
+          "close": 1329536,
+          "isDraftUnedited": true
+        },
+        {
+          "id": "Petrol II",
+          "open": 1782763,
+          "close": 1782763,
+          "isDraftUnedited": true
+        },
+        {
+          "id": "Diesel I",
+          "open": 930655,
+          "close": 930655,
+          "isDraftUnedited": true
+        },
+        {
+          "id": "Diesel II",
+          "open": 6902969,
+          "close": 6902969,
+          "isDraftUnedited": true
+        },
+        {
+          "id": "Diesel III",
+          "open": 4935611,
+          "close": 4935611,
+          "isDraftUnedited": true
+        }
+      ],
+      "deposits": [],
+      "purchases": [
+        {
+          "date": "2026-05-20",
+          "amount": 1,
+          "dieselLitres": 23931,
+          "petrolLitres": 0
+        }
+      ],
+      "dieselRate": 226.3,
+      "petrolRate": 218.3,
+      "closingBank": 0,
+      "closingCash": 0,
+      "nocPayments": [],
+      "openingBank": 0,
+      "openingCash": 0,
+      "withdrawals": [],
+      "outDieselLtr": 0,
+      "outPetrolLtr": 0
+    },
+    {
+      "date": "2026-05-21",
+      "charges": [],
+      "nozzles": [
+        {
+          "id": "Petrol I",
+          "open": 1329536,
+          "close": 1329536,
+          "isDraftUnedited": true
+        },
+        {
+          "id": "Petrol II",
+          "open": 1782763,
+          "close": 1782763,
+          "isDraftUnedited": true
+        },
+        {
+          "id": "Diesel I",
+          "open": 930655,
+          "close": 930655,
+          "isDraftUnedited": true
+        },
+        {
+          "id": "Diesel II",
+          "open": 6902969,
+          "close": 6902969,
+          "isDraftUnedited": true
+        },
+        {
+          "id": "Diesel III",
+          "open": 4935611,
+          "close": 4935611,
+          "isDraftUnedited": true
+        }
+      ],
+      "deposits": [],
+      "purchases": [],
+      "dieselRate": 226.3,
+      "petrolRate": 218.3,
+      "closingBank": 0,
+      "closingCash": 0,
+      "nocPayments": [],
+      "openingBank": 0,
+      "openingCash": 0,
+      "withdrawals": [],
+      "outDieselLtr": 0,
+      "outPetrolLtr": 0
+    },
+    {
+      "date": "2026-05-22",
+      "charges": [],
+      "nozzles": [
+        {
+          "id": "Petrol I",
+          "open": 1329536,
+          "close": 1329536,
+          "isDraftUnedited": true
+        },
+        {
+          "id": "Petrol II",
+          "open": 1782763,
+          "close": 1782763,
+          "isDraftUnedited": true
+        },
+        {
+          "id": "Diesel I",
+          "open": 930655,
+          "close": 930655,
+          "isDraftUnedited": true
+        },
+        {
+          "id": "Diesel II",
+          "open": 6902969,
+          "close": 6902969,
+          "isDraftUnedited": true
+        },
+        {
+          "id": "Diesel III",
+          "open": 4935611,
+          "close": 4935611,
+          "isDraftUnedited": true
+        }
+      ],
+      "deposits": [],
+      "purchases": [
+        {
+          "date": "2026-05-22",
+          "amount": 2,
+          "dieselLitres": 7982,
+          "petrolLitres": 12000
+        }
+      ],
+      "dieselRate": 226.3,
+      "petrolRate": 218.3,
+      "closingBank": 0,
+      "closingCash": 0,
+      "nocPayments": [],
+      "openingBank": 0,
+      "openingCash": 0,
+      "withdrawals": [],
+      "outDieselLtr": 0,
+      "outPetrolLtr": 0
+    },
+    {
+      "date": "2026-05-23",
+      "charges": [],
+      "nozzles": [
+        {
+          "id": "Petrol I",
+          "open": 1329536,
+          "close": 1329536,
+          "isDraftUnedited": true
+        },
+        {
+          "id": "Petrol II",
+          "open": 1782763,
+          "close": 1782763,
+          "isDraftUnedited": true
+        },
+        {
+          "id": "Diesel I",
+          "open": 930655,
+          "close": 930655,
+          "isDraftUnedited": true
+        },
+        {
+          "id": "Diesel II",
+          "open": 6902969,
+          "close": 6902969,
+          "isDraftUnedited": true
+        },
+        {
+          "id": "Diesel III",
+          "open": 4935611,
+          "close": 4935611,
+          "isDraftUnedited": true
+        }
+      ],
+      "deposits": [],
+      "purchases": [],
+      "dieselRate": 208.3,
+      "petrolRate": 220.3,
+      "closingBank": 0,
+      "closingCash": 0,
+      "nocPayments": [],
+      "openingBank": 0,
+      "openingCash": 0,
+      "withdrawals": [],
+      "outDieselLtr": 0,
+      "outPetrolLtr": 0
+    },
+    {
+      "date": "2026-05-24",
+      "charges": [],
+      "nozzles": [
+        {
+          "id": "Petrol I",
+          "open": 1329536,
+          "close": 1329536,
+          "isDraftUnedited": true
+        },
+        {
+          "id": "Petrol II",
+          "open": 1782763,
+          "close": 1782763,
+          "isDraftUnedited": true
+        },
+        {
+          "id": "Diesel I",
+          "open": 930655,
+          "close": 930655,
+          "isDraftUnedited": true
+        },
+        {
+          "id": "Diesel II",
+          "open": 6902969,
+          "close": 6902969,
+          "isDraftUnedited": true
+        },
+        {
+          "id": "Diesel III",
+          "open": 4935611,
+          "close": 4935611,
+          "isDraftUnedited": true
+        }
+      ],
+      "deposits": [],
+      "purchases": [],
+      "dieselRate": 226.3,
+      "petrolRate": 218.3,
+      "closingBank": 0,
+      "closingCash": 0,
+      "nocPayments": [],
+      "openingBank": 0,
+      "openingCash": 0,
+      "withdrawals": [],
+      "outDieselLtr": 0,
+      "outPetrolLtr": 0
+    },
+    {
+      "date": "2026-05-25",
+      "charges": [],
+      "nozzles": [
+        {
+          "id": "Petrol I",
+          "open": 1329536,
+          "close": 1329536,
+          "isDraftUnedited": true
+        },
+        {
+          "id": "Petrol II",
+          "open": 1782763,
+          "close": 1782763,
+          "isDraftUnedited": true
+        },
+        {
+          "id": "Diesel I",
+          "open": 930655,
+          "close": 930655,
+          "isDraftUnedited": true
+        },
+        {
+          "id": "Diesel II",
+          "open": 6902969,
+          "close": 6902969,
+          "isDraftUnedited": true
+        },
+        {
+          "id": "Diesel III",
+          "open": 4935611,
+          "close": 4935611,
+          "isDraftUnedited": true
+        }
+      ],
+      "deposits": [],
+      "purchases": [
+        {
+          "date": "2026-05-25",
+          "amount": 1,
+          "dieselLitres": 12000,
+          "petrolLitres": 0
+        }
+      ],
+      "dieselRate": 226.3,
+      "petrolRate": 218.3,
+      "closingBank": 0,
+      "closingCash": 0,
+      "nocPayments": [],
+      "openingBank": 0,
+      "openingCash": 0,
+      "withdrawals": [],
+      "outDieselLtr": 0,
+      "outPetrolLtr": 0
+    },
+    {
+      "date": "2026-05-26",
+      "charges": [],
+      "nozzles": [
+        {
+          "id": "Petrol I",
+          "open": 1329536,
+          "close": 1329536,
+          "isDraftUnedited": true
+        },
+        {
+          "id": "Petrol II",
+          "open": 1782763,
+          "close": 1782763,
+          "isDraftUnedited": true
+        },
+        {
+          "id": "Diesel I",
+          "open": 930655,
+          "close": 930655,
+          "isDraftUnedited": true
+        },
+        {
+          "id": "Diesel II",
+          "open": 6902969,
+          "close": 6902969,
+          "isDraftUnedited": true
+        },
+        {
+          "id": "Diesel III",
+          "open": 4935611,
+          "close": 4935611,
+          "isDraftUnedited": true
+        }
+      ],
+      "deposits": [],
+      "purchases": [
+        {
+          "date": "2026-05-26",
+          "amount": 1,
+          "dieselLitres": 24000,
+          "petrolLitres": 0
+        }
+      ],
+      "dieselRate": 226.3,
+      "petrolRate": 218.3,
+      "closingBank": 0,
+      "closingCash": 0,
+      "nocPayments": [],
+      "openingBank": 0,
+      "openingCash": 0,
+      "withdrawals": [],
+      "outDieselLtr": 0,
+      "outPetrolLtr": 0
+    },
+    {
+      "date": "2026-05-27",
+      "charges": [],
+      "nozzles": [
+        {
+          "id": "Petrol I",
+          "open": 1329536,
+          "close": 1329536,
+          "isDraftUnedited": true
+        },
+        {
+          "id": "Petrol II",
+          "open": 1782763,
+          "close": 1782763,
+          "isDraftUnedited": true
+        },
+        {
+          "id": "Diesel I",
+          "open": 930655,
+          "close": 930655,
+          "isDraftUnedited": true
+        },
+        {
+          "id": "Diesel II",
+          "open": 6902969,
+          "close": 6902969,
+          "isDraftUnedited": true
+        },
+        {
+          "id": "Diesel III",
+          "open": 4935611,
+          "close": 4935611,
+          "isDraftUnedited": true
+        }
+      ],
+      "deposits": [],
+      "purchases": [
+        {
+          "date": "2026-05-27",
+          "amount": 1,
+          "dieselLitres": 0,
+          "petrolLitres": 12000
+        }
+      ],
+      "dieselRate": 226.3,
+      "petrolRate": 218.3,
+      "closingBank": 0,
+      "closingCash": 0,
+      "nocPayments": [],
+      "openingBank": 0,
+      "openingCash": 0,
+      "withdrawals": [],
+      "outDieselLtr": 0,
+      "outPetrolLtr": 0
+    },
+    {
+      "date": "2026-05-28",
+      "charges": [],
+      "nozzles": [
+        {
+          "id": "Petrol I",
+          "open": 1329536,
+          "close": 1329536,
+          "isDraftUnedited": true
+        },
+        {
+          "id": "Petrol II",
+          "open": 1782763,
+          "close": 1782763,
+          "isDraftUnedited": true
+        },
+        {
+          "id": "Diesel I",
+          "open": 930655,
+          "close": 930655,
+          "isDraftUnedited": true
+        },
+        {
+          "id": "Diesel II",
+          "open": 6902969,
+          "close": 6902969,
+          "isDraftUnedited": true
+        },
+        {
+          "id": "Diesel III",
+          "open": 4935611,
+          "close": 4935611,
+          "isDraftUnedited": true
+        }
+      ],
+      "deposits": [],
+      "purchases": [
+        {
+          "date": "2026-05-28",
+          "amount": 1,
+          "dieselLitres": 12000,
+          "petrolLitres": 0
+        }
+      ],
+      "dieselRate": 226.3,
+      "petrolRate": 218.3,
+      "closingBank": 0,
+      "closingCash": 0,
+      "nocPayments": [],
+      "openingBank": 0,
+      "openingCash": 0,
+      "withdrawals": [],
+      "outDieselLtr": 0,
+      "outPetrolLtr": 0
+    },
+    {
+      "date": "2026-05-29",
+      "charges": [],
+      "nozzles": [
+        {
+          "id": "Petrol I",
+          "open": 1329536,
+          "close": 1329536,
+          "isDraftUnedited": true
+        },
+        {
+          "id": "Petrol II",
+          "open": 1782763,
+          "close": 1782763,
+          "isDraftUnedited": true
+        },
+        {
+          "id": "Diesel I",
+          "open": 930655,
+          "close": 930655,
+          "isDraftUnedited": true
+        },
+        {
+          "id": "Diesel II",
+          "open": 6902969,
+          "close": 6902969,
+          "isDraftUnedited": true
+        },
+        {
+          "id": "Diesel III",
+          "open": 4935611,
+          "close": 4935611,
+          "isDraftUnedited": true
+        }
+      ],
+      "deposits": [],
+      "purchases": [],
+      "dieselRate": 226.3,
+      "petrolRate": 218.3,
+      "closingBank": 0,
+      "closingCash": 0,
+      "nocPayments": [],
+      "openingBank": 0,
+      "openingCash": 0,
+      "withdrawals": [],
+      "outDieselLtr": 0,
+      "outPetrolLtr": 0
+    },
+    {
+      "date": "2026-05-30",
+      "charges": [],
+      "nozzles": [
+        {
+          "id": "Petrol I",
+          "open": 1329536,
+          "close": 1329536,
+          "isDraftUnedited": true
+        },
+        {
+          "id": "Petrol II",
+          "open": 1782763,
+          "close": 1782763,
+          "isDraftUnedited": true
+        },
+        {
+          "id": "Diesel I",
+          "open": 930655,
+          "close": 930655,
+          "isDraftUnedited": true
+        },
+        {
+          "id": "Diesel II",
+          "open": 6902969,
+          "close": 6902969,
+          "isDraftUnedited": true
+        },
+        {
+          "id": "Diesel III",
+          "open": 4935611,
+          "close": 4935611,
+          "isDraftUnedited": true
+        }
+      ],
+      "deposits": [],
+      "purchases": [],
+      "dieselRate": 226.3,
+      "petrolRate": 218.3,
+      "closingBank": 0,
+      "closingCash": 0,
+      "nocPayments": [],
+      "openingBank": 0,
+      "openingCash": 0,
+      "withdrawals": [],
+      "outDieselLtr": 0,
+      "outPetrolLtr": 0
+    },
+    {
+      "date": "2026-06-01",
+      "charges": [],
+      "nozzles": [
+        {
+          "id": "Petrol I",
+          "open": 1329536,
+          "close": 1329536,
+          "isDraftUnedited": true
+        },
+        {
+          "id": "Petrol II",
+          "open": 1782763,
+          "close": 1782763,
+          "isDraftUnedited": true
+        },
+        {
+          "id": "Diesel I",
+          "open": 930655,
+          "close": 930655,
+          "isDraftUnedited": true
+        },
+        {
+          "id": "Diesel II",
+          "open": 6902969,
+          "close": 6902969,
+          "isDraftUnedited": true
+        },
+        {
+          "id": "Diesel III",
+          "open": 4935611,
+          "close": 4935611,
+          "isDraftUnedited": true
+        }
+      ],
+      "deposits": [],
+      "purchases": [
+        {
+          "date": "2026-06-01",
+          "amount": 2,
+          "dieselLitres": 12000,
+          "petrolLitres": 12000
+        }
+      ],
+      "dieselRate": 226.3,
+      "petrolRate": 218.3,
+      "closingBank": 0,
+      "closingCash": 0,
+      "nocPayments": [],
+      "openingBank": 0,
+      "openingCash": 0,
+      "withdrawals": [],
+      "outDieselLtr": 0,
+      "outPetrolLtr": 0
+    },
+    {
+      "date": "2026-06-02",
+      "charges": [],
+      "nozzles": [
+        {
+          "id": "Petrol I",
+          "open": 1329536,
+          "close": 1329536,
+          "isDraftUnedited": true
+        },
+        {
+          "id": "Petrol II",
+          "open": 1782763,
+          "close": 1782763,
+          "isDraftUnedited": true
+        },
+        {
+          "id": "Diesel I",
+          "open": 930655,
+          "close": 930655,
+          "isDraftUnedited": true
+        },
+        {
+          "id": "Diesel II",
+          "open": 6902969,
+          "close": 6902969,
+          "isDraftUnedited": true
+        },
+        {
+          "id": "Diesel III",
+          "open": 4935611,
+          "close": 4935611,
+          "isDraftUnedited": true
+        }
+      ],
+      "deposits": [],
+      "purchases": [],
+      "dieselRate": 208.3,
+      "petrolRate": 220.3,
+      "closingBank": 0,
+      "closingCash": 0,
+      "nocPayments": [],
+      "openingBank": 0,
+      "openingCash": 0,
+      "withdrawals": [],
+      "outDieselLtr": 0,
+      "outPetrolLtr": 0
+    },
+    {
+      "date": "2026-06-03",
+      "charges": [],
+      "nozzles": [
+        {
+          "id": "Petrol I",
+          "open": 1329536,
+          "close": 1329536,
+          "isDraftUnedited": true
+        },
+        {
+          "id": "Petrol II",
+          "open": 1782763,
+          "close": 1782763,
+          "isDraftUnedited": true
+        },
+        {
+          "id": "Diesel I",
+          "open": 930655,
+          "close": 930655,
+          "isDraftUnedited": true
+        },
+        {
+          "id": "Diesel II",
+          "open": 6902969,
+          "close": 6902969,
+          "isDraftUnedited": true
+        },
+        {
+          "id": "Diesel III",
+          "open": 4935611,
+          "close": 4935611,
+          "isDraftUnedited": true
+        }
+      ],
+      "deposits": [],
+      "purchases": [],
+      "dieselRate": 208.3,
+      "petrolRate": 220.3,
+      "closingBank": 0,
+      "closingCash": 0,
+      "nocPayments": [],
+      "openingBank": 0,
+      "openingCash": 0,
+      "withdrawals": [],
+      "outDieselLtr": 2520.4,
+      "outPetrolLtr": 794.37
+    },
+    {
+      "date": "2026-06-06",
+      "charges": [],
+      "nozzles": [
+        {
+          "id": "Petrol I",
+          "open": 1329536,
+          "close": 1329536,
+          "isDraftUnedited": true
+        },
+        {
+          "id": "Petrol II",
+          "open": 1782763,
+          "close": 1782763,
+          "isDraftUnedited": true
+        },
+        {
+          "id": "Diesel I",
+          "open": 930655,
+          "close": 930655,
+          "isDraftUnedited": true
+        },
+        {
+          "id": "Diesel II",
+          "open": 6902969,
+          "close": 6902969,
+          "isDraftUnedited": true
+        },
+        {
+          "id": "Diesel III",
+          "open": 4935611,
+          "close": 4935611,
+          "isDraftUnedited": true
+        }
+      ],
+      "deposits": [],
+      "purchases": [],
+      "dieselRate": 208.3,
+      "petrolRate": 220.3,
+      "closingBank": 0,
+      "closingCash": 0,
+      "nocPayments": [],
+      "openingBank": 0,
+      "openingCash": 0,
+      "withdrawals": [],
+      "outDieselLtr": 2520.4,
+      "outPetrolLtr": 794.37
+    },
+    {
+      "date": "2026-05-31",
+      "charges": [],
+      "nozzles": [
+        {
+          "id": "Petrol I",
+          "open": 1329536,
+          "close": 1329536,
+          "isDraftUnedited": true
+        },
+        {
+          "id": "Petrol II",
+          "open": 1782763,
+          "close": 1782763,
+          "isDraftUnedited": true
+        },
+        {
+          "id": "Diesel I",
+          "open": 930655,
+          "close": 930655,
+          "isDraftUnedited": true
+        },
+        {
+          "id": "Diesel II",
+          "open": 6902969,
+          "close": 6902969,
+          "isDraftUnedited": true
+        },
+        {
+          "id": "Diesel III",
+          "open": 4935611,
+          "close": 4935611,
+          "isDraftUnedited": true
+        }
+      ],
+      "deposits": [],
+      "purchases": [],
+      "dieselRate": 226.3,
+      "petrolRate": 218.3,
+      "closingBank": 0,
+      "closingCash": 0,
+      "nocPayments": [],
+      "openingBank": 0,
+      "openingCash": 0,
+      "withdrawals": [],
+      "outDieselLtr": 0,
+      "outPetrolLtr": 0
+    }
+  ],
+  "bankCharges": [],
+  "collections": [
+    {
+      "date": "2026-05-14",
+      "amount": 100000,
+      "debtor": "Shiv Chaulagain",
+      "lastEdited": "2026-05-26T04:11:42.970Z"
+    },
+    {
+      "date": "2026-05-14",
+      "amount": 271560,
+      "debtor": "Prem  Lama",
+      "lastEdited": "2026-05-26T04:11:42.970Z"
+    },
+    {
+      "date": "2026-05-14",
+      "amount": 117400,
+      "debtor": "Siri Dai",
+      "lastEdited": "2026-05-26T04:11:42.970Z"
+    },
+    {
+      "date": "2026-05-14",
+      "amount": 54800,
+      "debtor": "6838 Saila",
+      "lastEdited": "2026-05-26T04:11:42.970Z"
+    },
+    {
+      "date": "2026-05-15",
+      "amount": 100000,
+      "debtor": "Ram Prasad Sapkota",
+      "lastEdited": "2026-05-26T04:11:42.970Z"
+    },
+    {
+      "date": "2026-05-15",
+      "amount": 136000,
+      "debtor": "Siri Dai",
+      "lastEdited": "2026-05-26T04:11:42.970Z"
+    },
+    {
+      "date": "2026-05-15",
+      "amount": 119095,
+      "debtor": "Bijay Parajuli(4294)",
+      "lastEdited": "2026-05-26T04:11:42.970Z"
+    },
+    {
+      "date": "2026-05-15",
+      "amount": 30000,
+      "debtor": "Ram Prasad Sapkota",
+      "lastEdited": "2026-05-26T04:11:42.970Z"
+    },
+    {
+      "date": "2026-05-16",
+      "amount": 200000,
+      "debtor": "Sandip Awale",
+      "lastEdited": "2026-05-26T04:11:42.970Z"
+    },
+    {
+      "date": "2026-05-17",
+      "amount": 200000,
+      "debtor": "Sandip Awale",
+      "lastEdited": "2026-05-26T04:11:42.970Z"
+    },
+    {
+      "date": "2026-05-18",
+      "amount": 200000,
+      "debtor": "Shib chaulagai",
+      "lastEdited": "2026-05-26T04:11:42.970Z"
+    },
+    {
+      "date": "2026-05-18",
+      "amount": 200000,
+      "debtor": "Prem  Lama",
+      "lastEdited": "2026-05-26T04:11:42.970Z"
+    },
+    {
+      "date": "2026-05-18",
+      "amount": 200000,
+      "debtor": "Rajkumar",
+      "lastEdited": "2026-05-26T04:11:42.970Z"
+    },
+    {
+      "date": "2026-05-18",
+      "amount": 56575,
+      "debtor": "Nidhi Shakti Pvt.Ltd",
+      "lastEdited": "2026-05-26T04:11:42.970Z"
+    },
+    {
+      "date": "2026-05-18",
+      "amount": 1000000,
+      "debtor": "Tuk Prasad - Three Dimensional Builders",
+      "lastEdited": "2026-05-26T04:11:42.970Z"
+    },
+    {
+      "date": "2026-05-18",
+      "amount": 200000,
+      "debtor": "Sandip Awale",
+      "lastEdited": "2026-05-26T04:11:42.970Z"
+    },
+    {
+      "date": "2026-05-19",
+      "amount": 30900,
+      "debtor": "Binod(2807)",
+      "lastEdited": "2026-05-26T04:11:42.970Z"
+    },
+    {
+      "date": "2026-05-19",
+      "amount": 137250,
+      "debtor": "Bijay Parajuli(4294)",
+      "lastEdited": "2026-05-26T04:11:42.970Z"
+    },
+    {
+      "date": "2026-05-19",
+      "amount": 24000,
+      "debtor": "Sanup (3805)",
+      "lastEdited": "2026-05-26T04:11:42.970Z"
+    },
+    {
+      "date": "2026-05-19",
+      "amount": 271560,
+      "debtor": "Prem  Lama",
+      "lastEdited": "2026-05-26T04:11:42.970Z"
+    },
+    {
+      "date": "2026-05-19",
+      "amount": 120000,
+      "debtor": "Dhandhoj Lama",
+      "lastEdited": "2026-05-26T04:11:42.970Z"
+    },
+    {
+      "date": "2026-05-19",
+      "amount": 218000,
+      "debtor": "Melamchi Indrawati Hume Pipe Udhyog",
+      "lastEdited": "2026-05-26T04:11:42.970Z"
+    },
+    {
+      "date": "2026-05-19",
+      "amount": 121705,
+      "debtor": "Joglal Shrestha",
+      "lastEdited": "2026-05-26T04:11:42.970Z"
+    },
+    {
+      "date": "2026-05-19",
+      "amount": 32000,
+      "debtor": "Min Bahadur Basnet",
+      "lastEdited": "2026-05-26T04:11:42.970Z"
+    },
+    {
+      "date": "2026-05-19",
+      "amount": 500000,
+      "debtor": "Sange Lama",
+      "lastEdited": "2026-05-26T04:11:42.970Z"
+    },
+    {
+      "date": "2026-05-20",
+      "amount": 200000,
+      "debtor": "Shib chaulagai",
+      "lastEdited": "2026-05-26T04:11:42.970Z"
+    },
+    {
+      "date": "2026-05-20",
+      "amount": 128450,
+      "debtor": "Rajkumar",
+      "lastEdited": "2026-05-26T04:11:42.970Z"
+    },
+    {
+      "date": "2026-05-20",
+      "amount": 465000,
+      "debtor": "Bindabasini Suppliers",
+      "lastEdited": "2026-05-26T04:11:42.970Z"
+    },
+    {
+      "date": "2026-05-20",
+      "amount": 53450,
+      "debtor": "6838 Saila",
+      "lastEdited": "2026-05-26T04:11:42.970Z"
+    },
+    {
+      "date": "2026-05-21",
+      "amount": 54990,
+      "debtor": "Sanup (3805)",
+      "lastEdited": "2026-05-26T04:11:42.970Z"
+    },
+    {
+      "date": "2026-05-21",
+      "amount": 300000,
+      "debtor": "Hari Krishna Parajuli",
+      "lastEdited": "2026-05-26T04:11:42.970Z"
+    },
+    {
+      "date": "2026-05-21",
+      "amount": 42150,
+      "debtor": "Binod(2807)",
+      "lastEdited": "2026-05-26T04:11:42.970Z"
+    },
+    {
+      "date": "2026-05-21",
+      "amount": 322477,
+      "debtor": "Prem  Lama",
+      "lastEdited": "2026-05-26T04:11:42.970Z"
+    },
+    {
+      "date": "2026-05-22",
+      "amount": 100000,
+      "debtor": "Ram Prasad Sapkota",
+      "lastEdited": "2026-05-26T04:11:42.970Z"
+    },
+    {
+      "date": "2026-05-22",
+      "amount": 1204000,
+      "debtor": "Tuk Prasad - Three Dimensional Builders",
+      "lastEdited": "2026-05-26T04:11:42.970Z"
+    },
+    {
+      "date": "2026-05-22",
+      "amount": 523051,
+      "debtor": "Prem  Lama",
+      "lastEdited": "2026-05-26T04:11:42.970Z"
+    },
+    {
+      "date": "2026-05-22",
+      "amount": 2715600,
+      "debtor": "3G Crusher",
+      "lastEdited": {
+        "date": "2026-05-23T09:44:49.858Z",
+        "user": "edited"
+      }
+    },
+    {
+      "date": "2026-05-23",
+      "amount": 66610,
+      "debtor": "Shib chaulagai",
+      "lastEdited": "2026-05-26T10:26:17.762Z"
+    },
+    {
+      "date": "2026-05-24",
+      "amount": 34800,
+      "debtor": "Sanup (3805)",
+      "lastEdited": "2026-05-26T10:32:27.298Z"
+    },
+    {
+      "date": "2026-05-25",
+      "amount": 78465,
+      "debtor": "Min Bahadur Basnet",
+      "lastEdited": "2026-05-26T10:38:22.834Z"
+    },
+    {
+      "date": "2026-05-25",
+      "amount": 45400,
+      "debtor": "Binod(2807)",
+      "lastEdited": "2026-05-26T10:38:31.442Z"
+    },
+    {
+      "date": "2026-05-25",
+      "amount": 150000,
+      "debtor": "Siri Dai",
+      "lastEdited": "2026-05-26T10:38:39.906Z"
+    },
+    {
+      "date": "2026-05-25",
+      "amount": 181589,
+      "debtor": "Sudarsan Giri",
+      "lastEdited": "2026-05-26T10:38:54.650Z"
+    },
+    {
+      "date": "2026-05-25",
+      "amount": 271560,
+      "debtor": "Prem  Lama",
+      "lastEdited": "2026-05-26T10:39:05.546Z"
+    },
+    {
+      "date": "2026-05-25",
+      "amount": 278570,
+      "debtor": "Bijay Parajuli(4294)",
+      "lastEdited": "2026-05-26T10:39:19.522Z"
+    },
+    {
+      "date": "2026-05-25",
+      "amount": 73636,
+      "debtor": "Worldlink Net",
+      "lastEdited": "2026-05-26T12:24:49.292Z"
+    },
+    {
+      "date": "2026-05-26",
+      "amount": 802882,
+      "debtor": "Mandan Deupur Nagarpalika",
+      "lastEdited": "2026-05-30T10:24:01.068Z"
+    },
+    {
+      "date": "2026-05-26",
+      "amount": 200000,
+      "debtor": "Krishna Pakhrin",
+      "lastEdited": "2026-05-30T10:24:12.684Z"
+    },
+    {
+      "date": "2026-05-27",
+      "amount": 30750,
+      "debtor": "Sanup (3805)",
+      "lastEdited": "2026-05-30T12:06:30.525Z"
+    },
+    {
+      "date": "2026-05-27",
+      "amount": 150000,
+      "debtor": "Sandip Awale",
+      "lastEdited": "2026-05-30T12:06:41.101Z"
+    },
+    {
+      "date": "2026-05-27",
+      "amount": 300000,
+      "debtor": "Prem  Lama",
+      "lastEdited": "2026-05-30T12:06:50.845Z"
+    },
+    {
+      "date": "2026-05-28",
+      "amount": 50000,
+      "debtor": "Sanup (3805)",
+      "lastEdited": "2026-05-30T13:00:49.687Z"
+    },
+    {
+      "date": "2026-05-28",
+      "amount": 63000,
+      "debtor": "6838 Saila",
+      "lastEdited": "2026-05-30T13:00:59.766Z"
+    },
+    {
+      "date": "2026-05-28",
+      "amount": 1000000,
+      "debtor": "Tuk Prasad - Three Dimensional Builders",
+      "lastEdited": "2026-05-30T13:01:22.631Z"
+    },
+    {
+      "date": "2026-05-28",
+      "amount": 200000,
+      "debtor": "Shib chaulagai",
+      "lastEdited": "2026-05-30T13:01:32.534Z"
+    },
+    {
+      "date": "2026-05-29",
+      "amount": 100000,
+      "debtor": "Siri Dai",
+      "lastEdited": "2026-05-30T13:23:08.567Z"
+    },
+    {
+      "date": "2026-05-29",
+      "amount": 500000,
+      "debtor": "Prem  Lama",
+      "lastEdited": "2026-05-30T13:23:21.047Z"
+    },
+    {
+      "date": "2026-05-29",
+      "amount": 200000,
+      "debtor": "Joglal Shrestha",
+      "lastEdited": "2026-05-30T13:23:30.055Z"
+    },
+    {
+      "date": "2026-05-29",
+      "amount": 250000,
+      "debtor": "Prem  Lama",
+      "lastEdited": "2026-05-30T13:23:44.487Z"
+    },
+    {
+      "date": "2026-05-29",
+      "amount": 20700,
+      "debtor": "Binod(2807)",
+      "lastEdited": "2026-05-30T13:24:09.526Z"
+    },
+    {
+      "date": "2026-05-29",
+      "amount": 27725,
+      "debtor": "Min Bahadur Basnet",
+      "lastEdited": "2026-05-30T13:24:18.615Z"
+    },
+    {
+      "date": "2026-06-01",
+      "amount": 100000,
+      "debtor": "Prem  Lama",
+      "lastEdited": "2026-06-02T07:58:36.852Z"
+    },
+    {
+      "date": "2026-06-01",
+      "amount": 81745,
+      "debtor": "Min Bahadur Basnet",
+      "lastEdited": "2026-06-02T07:58:55.973Z"
+    },
+    {
+      "date": "2026-06-01",
+      "amount": 38410,
+      "debtor": "Bhanja(8307)",
+      "lastEdited": "2026-06-02T07:59:10.148Z"
+    },
+    {
+      "date": "2026-06-01",
+      "amount": 70000,
+      "debtor": "Siri Dai",
+      "lastEdited": "2026-06-02T07:59:19.284Z"
+    },
+    {
+      "date": "2026-06-01",
+      "amount": 300000,
+      "debtor": "Joglal Shrestha",
+      "lastEdited": "2026-06-02T07:59:29.652Z"
+    },
+    {
+      "date": "2026-06-01",
+      "amount": 347835,
+      "debtor": "Bijay Parajuli(4294)",
+      "lastEdited": "2026-06-02T07:59:48.581Z"
+    },
+    {
+      "date": "2026-06-01",
+      "amount": 50000,
+      "debtor": "Binod(2807)",
+      "lastEdited": "2026-06-02T08:00:35.412Z"
+    },
+    {
+      "date": "2026-06-01",
+      "amount": 450000,
+      "debtor": "Hari Krishna Parajuli",
+      "lastEdited": "2026-06-02T08:00:47.460Z"
+    },
+    {
+      "date": "2026-06-02",
+      "amount": 28300,
+      "debtor": "Gaurishankar Khanij Udhyog Pvt. Ltd",
+      "lastEdited": "2026-06-04T08:21:20.229Z"
+    },
+    {
+      "date": "2026-06-02",
+      "amount": 100000,
+      "debtor": "Min Bahadur Basnet",
+      "lastEdited": "2026-06-04T08:21:29.205Z"
+    },
+    {
+      "date": "2026-06-02",
+      "amount": 500000,
+      "debtor": "Prem  Lama",
+      "lastEdited": "2026-06-04T08:21:48.389Z"
+    },
+    {
+      "date": "2026-06-02",
+      "amount": 216580,
+      "debtor": "Sher Construction",
+      "lastEdited": "2026-06-04T08:22:02.437Z"
+    },
+    {
+      "date": "2026-06-02",
+      "amount": 700000,
+      "debtor": "Tuk Prasad - Three Dimensional Builders",
+      "lastEdited": "2026-06-04T08:22:12.837Z"
+    },
+    {
+      "date": "2026-06-02",
+      "amount": 450000,
+      "debtor": "Sandip Awale",
+      "lastEdited": "2026-06-04T08:22:24.453Z"
+    }
+  ],
+  "creditSales": [
+    {
+      "date": "2026-05-14",
+      "amount": 125822.8,
+      "debtor": "Tuk Prasad - Three Dimensional Builders",
+      "lastEdited": "2026-05-26T04:11:42.969Z"
+    },
+    {
+      "date": "2026-05-14",
+      "amount": 24000,
+      "debtor": "Siri Dai",
+      "lastEdited": "2026-05-26T04:11:42.969Z"
+    },
+    {
+      "date": "2026-05-14",
+      "amount": 12899.1,
+      "debtor": "Sandip Awale",
+      "lastEdited": "2026-05-26T04:11:42.969Z"
+    },
+    {
+      "date": "2026-05-14",
+      "amount": 271560,
+      "debtor": "Prem  Lama",
+      "lastEdited": "2026-05-26T04:11:42.969Z"
+    },
+    {
+      "date": "2026-05-14",
+      "amount": 19620,
+      "debtor": "Ram Prasad Sapkota",
+      "lastEdited": "2026-05-26T04:11:42.969Z"
+    },
+    {
+      "date": "2026-05-14",
+      "amount": 6740,
+      "debtor": "Pepsi",
+      "lastEdited": "2026-05-26T04:11:42.969Z"
+    },
+    {
+      "date": "2026-05-14",
+      "amount": 50000,
+      "debtor": "Aarthik Sahakari",
+      "lastEdited": "2026-05-26T04:11:42.969Z"
+    },
+    {
+      "date": "2026-05-14",
+      "amount": 108705,
+      "debtor": "Prem  Lama",
+      "lastEdited": "2026-05-26T04:11:42.969Z"
+    },
+    {
+      "date": "2026-05-14",
+      "amount": 44250,
+      "debtor": "Bijay Parajuli(4294)",
+      "lastEdited": "2026-05-26T04:11:42.969Z"
+    },
+    {
+      "date": "2026-05-14",
+      "amount": 131510,
+      "debtor": "Dhandhoj Lama",
+      "lastEdited": "2026-05-26T04:11:42.969Z"
+    },
+    {
+      "date": "2026-05-14",
+      "amount": 38330,
+      "debtor": "Sange Lama",
+      "lastEdited": "2026-05-26T04:11:42.969Z"
+    },
+    {
+      "date": "2026-05-14",
+      "amount": 20250,
+      "debtor": "Hari Krishna Parajuli",
+      "lastEdited": "2026-05-26T04:11:42.969Z"
+    },
+    {
+      "date": "2026-05-14",
+      "amount": 12500,
+      "debtor": "Sange Lama",
+      "lastEdited": "2026-05-26T04:11:42.969Z"
+    },
+    {
+      "date": "2026-05-14",
+      "amount": 39282,
+      "debtor": "Mandan Deupur Nagarpalika",
+      "lastEdited": "2026-05-26T04:11:42.969Z"
+    },
+    {
+      "date": "2026-05-14",
+      "amount": 1746.4,
+      "debtor": "Worldlink Net",
+      "lastEdited": "2026-05-26T04:11:42.969Z"
+    },
+    {
+      "date": "2026-05-14",
+      "amount": 11541.3,
+      "debtor": "Sandip Awale",
+      "lastEdited": "2026-05-26T04:11:42.969Z"
+    },
+    {
+      "date": "2026-05-14",
+      "amount": 28100,
+      "debtor": "Shiv Chaulagain",
+      "lastEdited": "2026-05-26T04:11:42.969Z"
+    },
+    {
+      "date": "2026-05-15",
+      "amount": 22630,
+      "debtor": "Tuk Prasad - Three Dimensional Builders",
+      "lastEdited": "2026-05-26T04:11:42.969Z"
+    },
+    {
+      "date": "2026-05-15",
+      "amount": 31690,
+      "debtor": "Siri Dai",
+      "lastEdited": "2026-05-26T04:11:42.969Z"
+    },
+    {
+      "date": "2026-05-15",
+      "amount": 18104,
+      "debtor": "Sandip Awale",
+      "lastEdited": "2026-05-26T04:11:42.969Z"
+    },
+    {
+      "date": "2026-05-15",
+      "amount": 25575,
+      "debtor": "Shiv Chaulagain",
+      "lastEdited": "2026-05-26T04:11:42.969Z"
+    },
+    {
+      "date": "2026-05-15",
+      "amount": 19650,
+      "debtor": "Ram Prasad Sapkota",
+      "lastEdited": "2026-05-26T04:11:42.969Z"
+    },
+    {
+      "date": "2026-05-15",
+      "amount": 8295.4,
+      "debtor": "Melamchi Indrawati Hume Pipe Udhyog",
+      "lastEdited": "2026-05-26T04:11:42.969Z"
+    },
+    {
+      "date": "2026-05-15",
+      "amount": 64660,
+      "debtor": "Joglal Shrestha",
+      "lastEdited": "2026-05-26T04:11:42.969Z"
+    },
+    {
+      "date": "2026-05-15",
+      "amount": 24000,
+      "debtor": "Sanup (3805)",
+      "lastEdited": "2026-05-26T04:11:42.969Z"
+    },
+    {
+      "date": "2026-05-15",
+      "amount": 74635,
+      "debtor": "Mandan Deupur Nagarpalika",
+      "lastEdited": "2026-05-26T04:11:42.969Z"
+    },
+    {
+      "date": "2026-05-15",
+      "amount": 1091.5,
+      "debtor": "Worldlink Net",
+      "lastEdited": "2026-05-26T04:11:42.969Z"
+    },
+    {
+      "date": "2026-05-15",
+      "amount": 51500,
+      "debtor": "Prem  Lama",
+      "lastEdited": "2026-05-26T04:11:42.969Z"
+    },
+    {
+      "date": "2026-05-15",
+      "amount": 20115,
+      "debtor": "Hari Krishna Parajuli",
+      "lastEdited": "2026-05-26T04:11:42.969Z"
+    },
+    {
+      "date": "2026-05-15",
+      "amount": 55330,
+      "debtor": "Krishna Pakhrin",
+      "lastEdited": "2026-05-26T04:11:42.969Z"
+    },
+    {
+      "date": "2026-05-15",
+      "amount": 27010,
+      "debtor": "Rajkumar",
+      "lastEdited": "2026-05-26T04:11:42.969Z"
+    },
+    {
+      "date": "2026-05-15",
+      "amount": 86885,
+      "debtor": "Sange Lama",
+      "lastEdited": "2026-05-26T04:11:42.969Z"
+    },
+    {
+      "date": "2026-05-15",
+      "amount": 25950,
+      "debtor": "6838 Saila",
+      "lastEdited": "2026-05-26T04:11:42.969Z"
+    },
+    {
+      "date": "2026-05-15",
+      "amount": 43850,
+      "debtor": "Bijay Parajuli(4294)",
+      "lastEdited": "2026-05-26T04:11:42.969Z"
+    },
+    {
+      "date": "2026-05-16",
+      "amount": 9504.6,
+      "debtor": "Tuk Prasad - Three Dimensional Builders",
+      "lastEdited": "2026-05-26T04:11:42.969Z"
+    },
+    {
+      "date": "2026-05-16",
+      "amount": 38018.4,
+      "debtor": "Sandip Awale",
+      "lastEdited": "2026-05-26T04:11:42.969Z"
+    },
+    {
+      "date": "2026-05-16",
+      "amount": 22550,
+      "debtor": "Shiv Chaulagain",
+      "lastEdited": {
+        "date": "2026-05-25T16:58:04.351Z",
+        "user": "edited"
+      }
+    },
+    {
+      "date": "2026-05-16",
+      "amount": 18280,
+      "debtor": "Ram Prasad Sapkota",
+      "lastEdited": "2026-05-26T04:11:42.969Z"
+    },
+    {
+      "date": "2026-05-16",
+      "amount": 25571.9,
+      "debtor": "Melamchi Indrawati Hume Pipe Udhyog",
+      "lastEdited": "2026-05-26T04:11:42.969Z"
+    },
+    {
+      "date": "2026-05-16",
+      "amount": 12500,
+      "debtor": "Joglal Shrestha",
+      "lastEdited": "2026-05-26T04:11:42.969Z"
+    },
+    {
+      "date": "2026-05-16",
+      "amount": 23900,
+      "debtor": "Siri Dai",
+      "lastEdited": "2026-05-26T04:11:42.969Z"
+    },
+    {
+      "date": "2026-05-16",
+      "amount": 61565,
+      "debtor": "Prem  Lama",
+      "lastEdited": "2026-05-26T04:11:42.969Z"
+    },
+    {
+      "date": "2026-05-16",
+      "amount": 51390,
+      "debtor": "Sange Lama",
+      "lastEdited": "2026-05-26T04:11:42.969Z"
+    },
+    {
+      "date": "2026-05-16",
+      "amount": 42750,
+      "debtor": "Hari Krishna Parajuli",
+      "lastEdited": "2026-05-26T04:11:42.969Z"
+    },
+    {
+      "date": "2026-05-16",
+      "amount": 30900,
+      "debtor": "Binod(2807)",
+      "lastEdited": "2026-05-26T04:11:42.969Z"
+    },
+    {
+      "date": "2026-05-16",
+      "amount": 48400,
+      "debtor": "Bijay Parajuli(4294)",
+      "lastEdited": "2026-05-26T04:11:42.969Z"
+    },
+    {
+      "date": "2026-05-16",
+      "amount": 17100,
+      "debtor": "Rajkumar",
+      "lastEdited": "2026-05-26T04:11:42.969Z"
+    },
+    {
+      "date": "2026-05-17",
+      "amount": 49333.4,
+      "debtor": "Tuk Prasad - Three Dimensional Builders",
+      "lastEdited": "2026-05-26T04:11:42.969Z"
+    },
+    {
+      "date": "2026-05-17",
+      "amount": 10000,
+      "debtor": "Siri Dai",
+      "lastEdited": "2026-05-26T04:11:42.969Z"
+    },
+    {
+      "date": "2026-05-17",
+      "amount": 16700,
+      "debtor": "Joglal Shrestha",
+      "lastEdited": "2026-05-26T04:11:42.969Z"
+    },
+    {
+      "date": "2026-05-17",
+      "amount": 271560,
+      "debtor": "Prem  Lama",
+      "lastEdited": "2026-05-26T04:11:42.969Z"
+    },
+    {
+      "date": "2026-05-17",
+      "amount": 23580,
+      "debtor": "Ram Prasad Sapkota",
+      "lastEdited": "2026-05-26T04:11:42.969Z"
+    },
+    {
+      "date": "2026-05-17",
+      "amount": 26485,
+      "debtor": "Shib chaulagai",
+      "lastEdited": "2026-05-26T04:11:42.969Z"
+    },
+    {
+      "date": "2026-05-17",
+      "amount": 12672.8,
+      "debtor": "Sandip Awale",
+      "lastEdited": "2026-05-26T04:11:42.969Z"
+    },
+    {
+      "date": "2026-05-17",
+      "amount": 45260,
+      "debtor": "Mandan Deupur Nagarpalika",
+      "lastEdited": "2026-05-26T04:11:42.969Z"
+    },
+    {
+      "date": "2026-05-17",
+      "amount": 1091.5,
+      "debtor": "Worldlink Net",
+      "lastEdited": "2026-05-26T04:11:42.969Z"
+    },
+    {
+      "date": "2026-05-17",
+      "amount": 45180,
+      "debtor": "Krishna Pakhrin",
+      "lastEdited": "2026-05-26T04:11:42.969Z"
+    },
+    {
+      "date": "2026-05-17",
+      "amount": 95005,
+      "debtor": "Sange Lama",
+      "lastEdited": "2026-05-26T04:11:42.969Z"
+    },
+    {
+      "date": "2026-05-17",
+      "amount": 43225,
+      "debtor": "Hari Krishna Parajuli",
+      "lastEdited": "2026-05-26T04:11:42.969Z"
+    },
+    {
+      "date": "2026-05-17",
+      "amount": 45000,
+      "debtor": "Bijay Parajuli(4294)",
+      "lastEdited": "2026-05-26T04:11:42.969Z"
+    },
+    {
+      "date": "2026-05-17",
+      "amount": 17235,
+      "debtor": "Rajkumar",
+      "lastEdited": "2026-05-26T04:11:42.969Z"
+    },
+    {
+      "date": "2026-05-17",
+      "amount": 10000,
+      "debtor": "Prem  Lama",
+      "lastEdited": "2026-05-26T04:11:42.969Z"
+    },
+    {
+      "date": "2026-05-18",
+      "amount": 70000,
+      "debtor": "Tuk Prasad Cash",
+      "lastEdited": "2026-05-26T04:11:42.969Z"
+    },
+    {
+      "date": "2026-05-18",
+      "amount": 47975.6,
+      "debtor": "Tuk Prasad - Three Dimensional Builders",
+      "lastEdited": "2026-05-26T04:11:42.969Z"
+    },
+    {
+      "date": "2026-05-18",
+      "amount": 22630,
+      "debtor": "Sher Construction",
+      "lastEdited": "2026-05-26T04:11:42.969Z"
+    },
+    {
+      "date": "2026-05-18",
+      "amount": 35130,
+      "debtor": "Joglal Shrestha",
+      "lastEdited": "2026-05-26T04:11:42.969Z"
+    },
+    {
+      "date": "2026-05-18",
+      "amount": 93009.3,
+      "debtor": "Melamchi Indrawati Hume Pipe Udhyog",
+      "lastEdited": "2026-05-26T04:11:42.969Z"
+    },
+    {
+      "date": "2026-05-18",
+      "amount": 24555,
+      "debtor": "Ram Prasad Sapkota",
+      "lastEdited": "2026-05-26T04:11:42.969Z"
+    },
+    {
+      "date": "2026-05-18",
+      "amount": 36975,
+      "debtor": "Shib chaulagai",
+      "lastEdited": "2026-05-26T04:11:42.969Z"
+    },
+    {
+      "date": "2026-05-18",
+      "amount": 32360.9,
+      "debtor": "Sandip Awale",
+      "lastEdited": "2026-05-26T04:11:42.969Z"
+    },
+    {
+      "date": "2026-05-18",
+      "amount": 26285,
+      "debtor": "Siri Dai",
+      "lastEdited": "2026-05-26T04:11:42.969Z"
+    },
+    {
+      "date": "2026-05-18",
+      "amount": 26929.7,
+      "debtor": "Sudarsan Giri",
+      "lastEdited": "2026-05-26T04:11:42.969Z"
+    },
+    {
+      "date": "2026-05-18",
+      "amount": 79485,
+      "debtor": "Prem  Lama",
+      "lastEdited": "2026-05-26T04:11:42.969Z"
+    },
+    {
+      "date": "2026-05-18",
+      "amount": 32000,
+      "debtor": "Min Bahadur Basnet",
+      "lastEdited": "2026-05-26T04:11:42.969Z"
+    },
+    {
+      "date": "2026-05-18",
+      "amount": 44327.4,
+      "debtor": "Mandan Deupur Nagarpalika",
+      "lastEdited": "2026-05-26T04:11:42.969Z"
+    },
+    {
+      "date": "2026-05-18",
+      "amount": 41570,
+      "debtor": "Sange Lama",
+      "lastEdited": "2026-05-26T04:11:42.969Z"
+    },
+    {
+      "date": "2026-05-18",
+      "amount": 44230,
+      "debtor": "Bijay Parajuli(4294)",
+      "lastEdited": "2026-05-26T04:11:42.969Z"
+    },
+    {
+      "date": "2026-05-18",
+      "amount": 20665,
+      "debtor": "Krishna Pakhrin",
+      "lastEdited": "2026-05-26T04:11:42.969Z"
+    },
+    {
+      "date": "2026-05-18",
+      "amount": 31800,
+      "debtor": "Hari Krishna Parajuli",
+      "lastEdited": "2026-05-26T04:11:42.969Z"
+    },
+    {
+      "date": "2026-05-18",
+      "amount": 54990,
+      "debtor": "Sanup (3805)",
+      "lastEdited": "2026-05-26T04:11:42.969Z"
+    },
+    {
+      "date": "2026-05-19",
+      "amount": 85000,
+      "debtor": "Tuk Prasad Cash",
+      "lastEdited": "2026-05-26T04:11:42.969Z"
+    },
+    {
+      "date": "2026-05-19",
+      "amount": 98893.1,
+      "debtor": "Tuk Prasad - Three Dimensional Builders",
+      "lastEdited": "2026-05-26T04:11:42.969Z"
+    },
+    {
+      "date": "2026-05-19",
+      "amount": 20140.7,
+      "debtor": "Sudarsan Giri",
+      "lastEdited": "2026-05-26T04:11:42.969Z"
+    },
+    {
+      "date": "2026-05-19",
+      "amount": 27800,
+      "debtor": "Shib chaulagai",
+      "lastEdited": "2026-05-26T04:11:42.969Z"
+    },
+    {
+      "date": "2026-05-19",
+      "amount": 22500,
+      "debtor": "Indreni School",
+      "lastEdited": "2026-05-26T04:11:42.969Z"
+    },
+    {
+      "date": "2026-05-19",
+      "amount": 18556.6,
+      "debtor": "Melamchi Indrawati Hume Pipe Udhyog",
+      "lastEdited": "2026-05-26T04:11:42.969Z"
+    },
+    {
+      "date": "2026-05-19",
+      "amount": 14795,
+      "debtor": "Ram Prasad Sapkota",
+      "lastEdited": "2026-05-26T04:11:42.969Z"
+    },
+    {
+      "date": "2026-05-19",
+      "amount": 60648.4,
+      "debtor": "Sandip Awale",
+      "lastEdited": "2026-05-26T04:11:42.969Z"
+    },
+    {
+      "date": "2026-05-19",
+      "amount": 37570,
+      "debtor": "Prem  Lama",
+      "lastEdited": "2026-05-26T04:11:42.969Z"
+    },
+    {
+      "date": "2026-05-19",
+      "amount": 87980,
+      "debtor": "Sange Lama",
+      "lastEdited": "2026-05-26T04:11:42.969Z"
+    },
+    {
+      "date": "2026-05-19",
+      "amount": 27500,
+      "debtor": "6838 Saila",
+      "lastEdited": "2026-05-26T04:11:42.970Z"
+    },
+    {
+      "date": "2026-05-19",
+      "amount": 22675,
+      "debtor": "Rajkumar",
+      "lastEdited": "2026-05-26T04:11:42.970Z"
+    },
+    {
+      "date": "2026-05-19",
+      "amount": 56575,
+      "debtor": "Nidhi Shakti Pvt.Ltd",
+      "lastEdited": "2026-05-26T04:11:42.970Z"
+    },
+    {
+      "date": "2026-05-19",
+      "amount": 23505,
+      "debtor": "Krishna Pakhrin",
+      "lastEdited": "2026-05-26T04:11:42.970Z"
+    },
+    {
+      "date": "2026-05-19",
+      "amount": 42400,
+      "debtor": "Hari Krishna Parajuli",
+      "lastEdited": "2026-05-26T04:11:42.970Z"
+    },
+    {
+      "date": "2026-05-19",
+      "amount": 41365,
+      "debtor": "Bijay Parajuli(4294)",
+      "lastEdited": "2026-05-26T04:11:42.970Z"
+    },
+    {
+      "date": "2026-05-20",
+      "amount": 95000,
+      "debtor": "Tuk Prasad Cash",
+      "lastEdited": "2026-05-26T04:11:42.970Z"
+    },
+    {
+      "date": "2026-05-20",
+      "amount": 98440.5,
+      "debtor": "Tuk Prasad - Three Dimensional Builders",
+      "lastEdited": "2026-05-26T04:11:42.970Z"
+    },
+    {
+      "date": "2026-05-20",
+      "amount": 31908.3,
+      "debtor": "Sandip Awale",
+      "lastEdited": "2026-05-26T04:11:42.970Z"
+    },
+    {
+      "date": "2026-05-20",
+      "amount": 15000,
+      "debtor": "Siri Dai",
+      "lastEdited": "2026-05-26T04:11:42.970Z"
+    },
+    {
+      "date": "2026-05-20",
+      "amount": 52135,
+      "debtor": "Joglal Shrestha",
+      "lastEdited": "2026-05-26T04:11:42.970Z"
+    },
+    {
+      "date": "2026-05-20",
+      "amount": 55443.5,
+      "debtor": "Melamchi Indrawati Hume Pipe Udhyog",
+      "lastEdited": "2026-05-26T04:11:42.970Z"
+    },
+    {
+      "date": "2026-05-20",
+      "amount": 19660,
+      "debtor": "Ram Prasad Sapkota",
+      "lastEdited": "2026-05-26T04:11:42.970Z"
+    },
+    {
+      "date": "2026-05-20",
+      "amount": 25200,
+      "debtor": "Shib chaulagai",
+      "lastEdited": "2026-05-26T04:11:42.970Z"
+    },
+    {
+      "date": "2026-05-20",
+      "amount": 91565,
+      "debtor": "Prem  Lama",
+      "lastEdited": "2026-05-26T04:11:42.970Z"
+    },
+    {
+      "date": "2026-05-20",
+      "amount": 106380,
+      "debtor": "Sange Lama",
+      "lastEdited": "2026-05-26T04:11:42.970Z"
+    },
+    {
+      "date": "2026-05-20",
+      "amount": 24625,
+      "debtor": "Rajkumar",
+      "lastEdited": "2026-05-26T04:11:42.970Z"
+    },
+    {
+      "date": "2026-05-20",
+      "amount": 43615,
+      "debtor": "Hari Krishna Parajuli",
+      "lastEdited": "2026-05-26T04:11:42.970Z"
+    },
+    {
+      "date": "2026-05-20",
+      "amount": 21850,
+      "debtor": "Binod(2807)",
+      "lastEdited": "2026-05-26T04:11:42.970Z"
+    },
+    {
+      "date": "2026-05-20",
+      "amount": 43630,
+      "debtor": "Bijay Parajuli(4294)",
+      "lastEdited": "2026-05-26T04:11:42.970Z"
+    },
+    {
+      "date": "2026-05-20",
+      "amount": 25165,
+      "debtor": "Dhandhoj Lama",
+      "lastEdited": "2026-05-26T04:11:42.970Z"
+    },
+    {
+      "date": "2026-05-20",
+      "amount": 43610,
+      "debtor": "Krishna Pakhrin",
+      "lastEdited": "2026-05-26T04:11:42.970Z"
+    },
+    {
+      "date": "2026-05-20",
+      "amount": 213500,
+      "debtor": "Sange Lama",
+      "lastEdited": "2026-05-26T04:11:42.970Z"
+    },
+    {
+      "date": "2026-05-20",
+      "amount": 30000,
+      "debtor": "Basu Dev Dahal- Debtor",
+      "lastEdited": "2026-05-26T04:11:42.970Z"
+    },
+    {
+      "date": "2026-05-20",
+      "amount": 50000,
+      "debtor": "Aarthik Sahakari",
+      "lastEdited": "2026-05-26T04:11:42.970Z"
+    },
+    {
+      "date": "2026-05-21",
+      "amount": 40000,
+      "debtor": "Tuk Prasad Cash",
+      "lastEdited": "2026-05-26T04:11:42.970Z"
+    },
+    {
+      "date": "2026-05-21",
+      "amount": 81694.3,
+      "debtor": "Tuk Prasad - Three Dimensional Builders",
+      "lastEdited": "2026-05-26T04:11:42.970Z"
+    },
+    {
+      "date": "2026-05-21",
+      "amount": 9278.3,
+      "debtor": "Sudarsan Giri",
+      "lastEdited": "2026-05-26T04:11:42.970Z"
+    },
+    {
+      "date": "2026-05-21",
+      "amount": 40200,
+      "debtor": "Siri Dai",
+      "lastEdited": "2026-05-26T04:11:42.970Z"
+    },
+    {
+      "date": "2026-05-21",
+      "amount": 24893,
+      "debtor": "Sandip Awale",
+      "lastEdited": "2026-05-26T04:11:42.970Z"
+    },
+    {
+      "date": "2026-05-21",
+      "amount": 60195.8,
+      "debtor": "Sher Construction",
+      "lastEdited": "2026-05-26T04:11:42.970Z"
+    },
+    {
+      "date": "2026-05-21",
+      "amount": 29055,
+      "debtor": "Joglal Shrestha",
+      "lastEdited": "2026-05-26T04:11:42.970Z"
+    },
+    {
+      "date": "2026-05-21",
+      "amount": 35529.1,
+      "debtor": "Melamchi Indrawati Hume Pipe Udhyog",
+      "lastEdited": "2026-05-26T04:11:42.970Z"
+    },
+    {
+      "date": "2026-05-21",
+      "amount": 77316,
+      "debtor": "Prem  Lama",
+      "lastEdited": "2026-05-26T04:11:42.970Z"
+    },
+    {
+      "date": "2026-05-21",
+      "amount": 74040,
+      "debtor": "Sange Lama",
+      "lastEdited": "2026-05-26T04:11:42.970Z"
+    },
+    {
+      "date": "2026-05-21",
+      "amount": 40780,
+      "debtor": "Hari Krishna Parajuli",
+      "lastEdited": "2026-05-26T04:11:42.970Z"
+    },
+    {
+      "date": "2026-05-21",
+      "amount": 39140,
+      "debtor": "Bijay Parajuli(4294)",
+      "lastEdited": "2026-05-26T04:11:42.970Z"
+    },
+    {
+      "date": "2026-05-21",
+      "amount": 21050,
+      "debtor": "Krishna Pakhrin",
+      "lastEdited": "2026-05-26T04:11:42.970Z"
+    },
+    {
+      "date": "2026-05-21",
+      "amount": 20100,
+      "debtor": "Binod(2807)",
+      "lastEdited": "2026-05-26T04:11:42.970Z"
+    },
+    {
+      "date": "2026-05-21",
+      "amount": 322477.5,
+      "debtor": "Prem  Lama",
+      "lastEdited": "2026-05-26T04:11:42.970Z"
+    },
+    {
+      "date": "2026-05-21",
+      "amount": 26930,
+      "debtor": "Shiv Chaulagain",
+      "lastEdited": {
+        "date": "2026-05-23T10:16:06.341Z",
+        "user": "edited"
+      }
+    },
+    {
+      "date": "2026-05-21",
+      "amount": 19392.1,
+      "debtor": "Mandan Deupur Nagarpalika",
+      "lastEdited": "2026-05-26T04:11:42.970Z"
+    },
+    {
+      "date": "2026-05-22",
+      "amount": 61327.3,
+      "debtor": "Tuk Prasad - Three Dimensional Builders",
+      "lastEdited": "2026-05-26T04:11:42.970Z"
+    },
+    {
+      "date": "2026-05-22",
+      "amount": 80000,
+      "debtor": "Tuk Prasad Cash",
+      "lastEdited": "2026-05-26T04:11:42.970Z"
+    },
+    {
+      "date": "2026-05-22",
+      "amount": 19527,
+      "debtor": "Sudarsan Giri",
+      "lastEdited": "2026-05-26T04:11:42.970Z"
+    },
+    {
+      "date": "2026-05-22",
+      "amount": 57425,
+      "debtor": "Joglal Shrestha",
+      "lastEdited": "2026-05-26T04:11:42.970Z"
+    },
+    {
+      "date": "2026-05-22",
+      "amount": 40700,
+      "debtor": "Siri Dai",
+      "lastEdited": "2026-05-26T04:11:42.970Z"
+    },
+    {
+      "date": "2026-05-22",
+      "amount": 24214.1,
+      "debtor": "Melamchi Indrawati Hume Pipe Udhyog",
+      "lastEdited": "2026-05-26T04:11:42.970Z"
+    },
+    {
+      "date": "2026-05-22",
+      "amount": 46295,
+      "debtor": "Shiv Chaulagain",
+      "lastEdited": {
+        "date": "2026-05-23T10:16:42.603Z",
+        "user": "edited"
+      }
+    },
+    {
+      "date": "2026-05-22",
+      "amount": 50000,
+      "debtor": "Aarthik Sahakari",
+      "lastEdited": "2026-05-26T04:11:42.970Z"
+    },
+    {
+      "date": "2026-05-22",
+      "amount": 114200,
+      "debtor": "Prem  Lama",
+      "lastEdited": "2026-05-26T04:11:42.970Z"
+    },
+    {
+      "date": "2026-05-22",
+      "amount": 42515,
+      "debtor": "Krishna Pakhrin",
+      "lastEdited": "2026-05-26T04:11:42.970Z"
+    },
+    {
+      "date": "2026-05-22",
+      "amount": 56425,
+      "debtor": "Sange Lama",
+      "lastEdited": "2026-05-26T04:11:42.970Z"
+    },
+    {
+      "date": "2026-05-22",
+      "amount": 41000,
+      "debtor": "Bijay Parajuli(4294)",
+      "lastEdited": "2026-05-26T04:11:42.970Z"
+    },
+    {
+      "date": "2026-05-22",
+      "amount": 31550,
+      "debtor": "Hari Krishna Parajuli",
+      "lastEdited": "2026-05-26T04:11:42.970Z"
+    },
+    {
+      "date": "2026-05-22",
+      "amount": 25330,
+      "debtor": "Rajkumar",
+      "lastEdited": "2026-05-26T04:11:42.970Z"
+    },
+    {
+      "date": "2026-05-22",
+      "amount": 12100,
+      "debtor": "Sanup (3805)",
+      "lastEdited": "2026-05-26T04:11:42.970Z"
+    },
+    {
+      "date": "2026-05-22",
+      "amount": 25000,
+      "debtor": "Vittartha Sewa Pvt. Ltd.",
+      "lastEdited": {
+        "date": "2026-05-25T17:01:04.583Z",
+        "user": "edited"
+      }
+    },
+    {
+      "date": "2026-05-14",
+      "amount": 5282,
+      "debtor": "Mandan Deupur Nagarpalika",
+      "lastEdited": "2026-05-26T05:48:57.334Z"
+    },
+    {
+      "date": "2026-05-23",
+      "amount": 66305.9,
+      "debtor": "Tuk Prasad - Three Dimensional Builders",
+      "lastEdited": "2026-05-26T10:11:33.474Z"
+    },
+    {
+      "date": "2026-05-23",
+      "amount": 40000,
+      "debtor": "Tuk Prasad Cash",
+      "lastEdited": "2026-05-26T10:11:47.746Z"
+    },
+    {
+      "date": "2026-05-23",
+      "amount": 20610,
+      "debtor": "Sher Construction",
+      "lastEdited": "2026-05-26T10:12:02.546Z"
+    },
+    {
+      "date": "2026-05-23",
+      "amount": 55000,
+      "debtor": "Siri Dai",
+      "lastEdited": "2026-05-26T10:12:16.290Z"
+    },
+    {
+      "date": "2026-05-23",
+      "amount": 71811.4,
+      "debtor": "Melamchi Indrawati Hume Pipe Udhyog",
+      "lastEdited": "2026-05-26T10:12:36.922Z"
+    },
+    {
+      "date": "2026-05-23",
+      "amount": 42870,
+      "debtor": "Shib chaulagai",
+      "lastEdited": "2026-05-26T10:12:49.954Z"
+    },
+    {
+      "date": "2026-05-23",
+      "amount": 65853.3,
+      "debtor": "Sandip Awale",
+      "lastEdited": "2026-05-26T10:13:02.466Z"
+    },
+    {
+      "date": "2026-05-23",
+      "amount": 55085,
+      "debtor": "Joglal Shrestha",
+      "lastEdited": "2026-05-26T10:13:23.490Z"
+    },
+    {
+      "date": "2026-05-23",
+      "amount": 25100,
+      "debtor": "Prem  Lama",
+      "lastEdited": "2026-05-26T10:13:40.826Z"
+    },
+    {
+      "date": "2026-05-23",
+      "amount": 10915,
+      "debtor": "Mandan Deupur Nagarpalika",
+      "lastEdited": "2026-05-26T10:13:55.906Z"
+    },
+    {
+      "date": "2026-05-23",
+      "amount": 5020.9,
+      "debtor": "Worldlink Net",
+      "lastEdited": "2026-05-26T10:14:21.522Z"
+    },
+    {
+      "date": "2026-05-23",
+      "amount": 50080,
+      "debtor": "Sange Lama",
+      "lastEdited": "2026-05-26T10:21:45.172Z"
+    },
+    {
+      "date": "2026-05-23",
+      "amount": 22700,
+      "debtor": "Sanup (3805)",
+      "lastEdited": "2026-05-26T10:21:56.298Z"
+    },
+    {
+      "date": "2026-05-23",
+      "amount": 31910,
+      "debtor": "Hari Krishna Parajuli",
+      "lastEdited": "2026-05-26T10:22:19.706Z"
+    },
+    {
+      "date": "2026-05-23",
+      "amount": 30910,
+      "debtor": "Bijay Parajuli(4294)",
+      "lastEdited": "2026-05-26T10:22:34.258Z"
+    },
+    {
+      "date": "2026-05-23",
+      "amount": 11470,
+      "debtor": "Krishna Pakhrin",
+      "lastEdited": "2026-05-26T10:22:47.170Z"
+    },
+    {
+      "date": "2026-05-24",
+      "amount": 80000,
+      "debtor": "Tuk Prasad Cash",
+      "lastEdited": "2026-05-26T10:28:57.218Z"
+    },
+    {
+      "date": "2026-05-24",
+      "amount": 85767.7,
+      "debtor": "Tuk Prasad - Three Dimensional Builders",
+      "lastEdited": "2026-05-26T10:29:05.874Z"
+    },
+    {
+      "date": "2026-05-24",
+      "amount": 53600,
+      "debtor": "Joglal Shrestha",
+      "lastEdited": "2026-05-26T10:29:16.482Z"
+    },
+    {
+      "date": "2026-05-24",
+      "amount": 33060,
+      "debtor": "Siri Dai",
+      "lastEdited": "2026-05-26T10:29:26.482Z"
+    },
+    {
+      "date": "2026-05-24",
+      "amount": 52275.3,
+      "debtor": "Sher Construction",
+      "lastEdited": "2026-05-26T10:29:44.770Z"
+    },
+    {
+      "date": "2026-05-24",
+      "amount": 271560,
+      "debtor": "Prem  Lama",
+      "lastEdited": "2026-05-26T10:30:01.538Z"
+    },
+    {
+      "date": "2026-05-24",
+      "amount": 52049,
+      "debtor": "Sandip Awale",
+      "lastEdited": "2026-05-26T10:30:16.458Z"
+    },
+    {
+      "date": "2026-05-24",
+      "amount": 5457.5,
+      "debtor": "Mandan Deupur Nagarpalika",
+      "lastEdited": "2026-05-26T10:30:28.706Z"
+    },
+    {
+      "date": "2026-05-24",
+      "amount": 3711.1,
+      "debtor": "Worldlink Net",
+      "lastEdited": "2026-05-26T10:30:39.018Z"
+    },
+    {
+      "date": "2026-05-24",
+      "amount": 50300,
+      "debtor": "Prem  Lama",
+      "lastEdited": "2026-05-26T10:30:47.874Z"
+    },
+    {
+      "date": "2026-05-24",
+      "amount": 30000,
+      "debtor": "Min Bahadur Basnet",
+      "lastEdited": "2026-05-26T10:30:56.522Z"
+    },
+    {
+      "date": "2026-05-24",
+      "amount": 48230,
+      "debtor": "Bijay Parajuli(4294)",
+      "lastEdited": "2026-05-26T10:31:15.858Z"
+    },
+    {
+      "date": "2026-05-24",
+      "amount": 85805,
+      "debtor": "Sange Lama",
+      "lastEdited": "2026-05-26T10:31:37.546Z"
+    },
+    {
+      "date": "2026-05-24",
+      "amount": 26755,
+      "debtor": "Rajkumar",
+      "lastEdited": "2026-05-26T10:31:51.378Z"
+    },
+    {
+      "date": "2026-05-24",
+      "amount": 57680,
+      "debtor": "Hari Krishna Parajuli",
+      "lastEdited": "2026-05-26T10:32:01.322Z"
+    },
+    {
+      "date": "2026-05-24",
+      "amount": 20930,
+      "debtor": "Krishna Pakhrin",
+      "lastEdited": "2026-05-26T10:32:13.298Z"
+    },
+    {
+      "date": "2026-05-25",
+      "amount": 55000,
+      "debtor": "Tuk Prasad Cash",
+      "lastEdited": "2026-05-26T10:34:13.874Z"
+    },
+    {
+      "date": "2026-05-25",
+      "amount": 66305.9,
+      "debtor": "Tuk Prasad - Three Dimensional Builders",
+      "lastEdited": "2026-05-26T10:34:29.650Z"
+    },
+    {
+      "date": "2026-05-25",
+      "amount": 54538.3,
+      "debtor": "Sandip Awale",
+      "lastEdited": "2026-05-26T10:34:44.258Z"
+    },
+    {
+      "date": "2026-05-25",
+      "amount": 15800,
+      "debtor": "Siri Dai",
+      "lastEdited": "2026-05-26T10:34:57.218Z"
+    },
+    {
+      "date": "2026-05-25",
+      "amount": 101850,
+      "debtor": "Bindabasini Suppliers",
+      "lastEdited": "2026-05-26T10:35:08.962Z"
+    },
+    {
+      "date": "2026-05-25",
+      "amount": 45975,
+      "debtor": "Joglal Shrestha",
+      "lastEdited": "2026-05-26T10:35:20.794Z"
+    },
+    {
+      "date": "2026-05-25",
+      "amount": 66800,
+      "debtor": "Prem  Lama",
+      "lastEdited": "2026-05-26T10:35:34.034Z"
+    },
+    {
+      "date": "2026-05-25",
+      "amount": 50000,
+      "debtor": "Aarthik Sahakari",
+      "lastEdited": "2026-05-26T10:35:43.698Z"
+    },
+    {
+      "date": "2026-05-25",
+      "amount": 108584,
+      "debtor": "Mandan Deupur Nagarpalika",
+      "lastEdited": "2026-05-26T10:35:56.058Z"
+    },
+    {
+      "date": "2026-05-25",
+      "amount": 1091.5,
+      "debtor": "Worldlink Net",
+      "lastEdited": "2026-05-26T10:36:08.866Z"
+    },
+    {
+      "date": "2026-05-25",
+      "amount": 27750,
+      "debtor": "Krishna Pakhrin",
+      "lastEdited": "2026-05-26T10:36:22.466Z"
+    },
+    {
+      "date": "2026-05-25",
+      "amount": 93900,
+      "debtor": "Sange Lama",
+      "lastEdited": "2026-05-26T10:36:32.666Z"
+    },
+    {
+      "date": "2026-05-25",
+      "amount": 51550,
+      "debtor": "Hari Krishna Parajuli",
+      "lastEdited": "2026-05-26T10:37:05.474Z"
+    },
+    {
+      "date": "2026-05-25",
+      "amount": 34870,
+      "debtor": "Bijay Parajuli(4294)",
+      "lastEdited": "2026-05-26T10:37:19.346Z"
+    },
+    {
+      "date": "2026-05-25",
+      "amount": 65785,
+      "debtor": "Dhandhoj Lama",
+      "lastEdited": "2026-05-26T10:37:38.258Z"
+    },
+    {
+      "date": "2026-05-25",
+      "amount": 21302,
+      "debtor": "Binod(2807)",
+      "lastEdited": "2026-05-26T10:38:04.570Z"
+    },
+    {
+      "date": "2026-05-26",
+      "amount": 75000,
+      "debtor": "Tuk Prasad Cash",
+      "lastEdited": "2026-05-30T10:14:56.660Z"
+    },
+    {
+      "date": "2026-05-26",
+      "amount": 63816.6,
+      "debtor": "Tuk Prasad - Three Dimensional Builders",
+      "lastEdited": "2026-05-30T10:15:08.556Z"
+    },
+    {
+      "date": "2026-05-26",
+      "amount": 26703.4,
+      "debtor": "Sandip Awale",
+      "lastEdited": "2026-05-30T10:15:21.710Z"
+    },
+    {
+      "date": "2026-05-26",
+      "amount": 10000,
+      "debtor": "Siri Dai",
+      "lastEdited": "2026-05-30T10:15:32.668Z"
+    },
+    {
+      "date": "2026-05-26",
+      "amount": 12660,
+      "debtor": "Joglal Shrestha",
+      "lastEdited": "2026-05-30T10:15:43.948Z"
+    },
+    {
+      "date": "2026-05-26",
+      "amount": 45735,
+      "debtor": "Shib chaulagai",
+      "lastEdited": "2026-05-30T10:16:27.820Z"
+    },
+    {
+      "date": "2026-05-26",
+      "amount": 6960,
+      "debtor": "Pepsi",
+      "lastEdited": "2026-05-30T10:17:19.964Z"
+    },
+    {
+      "date": "2026-05-26",
+      "amount": 50000,
+      "debtor": "Aarthik Sahakari",
+      "lastEdited": "2026-05-30T10:17:34.748Z"
+    },
+    {
+      "date": "2026-05-26",
+      "amount": 49105,
+      "debtor": "Prem  Lama",
+      "lastEdited": "2026-05-30T10:17:44.572Z"
+    },
+    {
+      "date": "2026-05-26",
+      "amount": 52170,
+      "debtor": "Min Bahadur Basnet",
+      "lastEdited": "2026-05-30T10:17:55.276Z"
+    },
+    {
+      "date": "2026-05-26",
+      "amount": 33334.7,
+      "debtor": "Mandan Deupur Nagarpalika",
+      "lastEdited": "2026-05-30T10:18:07.260Z"
+    },
+    {
+      "date": "2026-05-26",
+      "amount": 1091.5,
+      "debtor": "Worldlink Net",
+      "lastEdited": "2026-05-30T10:18:17.324Z"
+    },
+    {
+      "date": "2026-05-26",
+      "amount": 26600,
+      "debtor": "6838 Saila",
+      "lastEdited": "2026-05-30T10:18:29.068Z"
+    },
+    {
+      "date": "2026-05-26",
+      "amount": 49155,
+      "debtor": "Krishna Pakhrin",
+      "lastEdited": "2026-05-30T10:18:41.372Z"
+    },
+    {
+      "date": "2026-05-26",
+      "amount": 41040,
+      "debtor": "Hari Krishna Parajuli",
+      "lastEdited": "2026-05-30T10:18:54.156Z"
+    },
+    {
+      "date": "2026-05-26",
+      "amount": 43900,
+      "debtor": "Bijay Parajuli(4294)",
+      "lastEdited": "2026-05-30T10:19:06.620Z"
+    },
+    {
+      "date": "2026-05-26",
+      "amount": 12380,
+      "debtor": "Sange Lama",
+      "lastEdited": "2026-05-30T10:19:17.692Z"
+    },
+    {
+      "date": "2026-05-26",
+      "amount": 26650,
+      "debtor": "Rajkumar",
+      "lastEdited": "2026-05-30T10:19:30.701Z"
+    },
+    {
+      "date": "2026-05-26",
+      "amount": 21045.9,
+      "debtor": "Sudarsan Giri",
+      "lastEdited": "2026-05-30T10:19:42.908Z"
+    },
+    {
+      "date": "2026-05-26",
+      "amount": 30750,
+      "debtor": "Sanup (3805)",
+      "lastEdited": "2026-05-30T10:19:52.732Z"
+    },
+    {
+      "date": "2026-05-26",
+      "amount": 49400,
+      "debtor": "Shib chaulagai",
+      "lastEdited": "2026-05-30T10:20:00.796Z"
+    },
+    {
+      "date": "2026-05-27",
+      "amount": 90000,
+      "debtor": "Tuk Prasad Cash",
+      "lastEdited": "2026-05-30T12:00:27.069Z"
+    },
+    {
+      "date": "2026-05-27",
+      "amount": 54764.6,
+      "debtor": "Tuk Prasad - Three Dimensional Builders",
+      "lastEdited": "2026-05-30T12:00:34.973Z"
+    },
+    {
+      "date": "2026-05-27",
+      "amount": 12446.5,
+      "debtor": "Sandip Awale",
+      "lastEdited": "2026-05-30T12:00:46.637Z"
+    },
+    {
+      "date": "2026-05-27",
+      "amount": 65480,
+      "debtor": "Joglal Shrestha",
+      "lastEdited": "2026-05-30T12:01:01.597Z"
+    },
+    {
+      "date": "2026-05-27",
+      "amount": 22416,
+      "debtor": "Indreni School",
+      "lastEdited": "2026-05-30T12:01:15.389Z"
+    },
+    {
+      "date": "2026-05-27",
+      "amount": 60195.8,
+      "debtor": "Melamchi Indrawati Hume Pipe Udhyog",
+      "lastEdited": "2026-05-30T12:01:30.445Z"
+    },
+    {
+      "date": "2026-05-27",
+      "amount": 39255,
+      "debtor": "Shib chaulagai",
+      "lastEdited": "2026-05-30T12:01:40.125Z"
+    },
+    {
+      "date": "2026-05-27",
+      "amount": 300000,
+      "debtor": "Prem  Lama",
+      "lastEdited": "2026-05-30T12:01:53.245Z"
+    },
+    {
+      "date": "2026-05-27",
+      "amount": 80274.8,
+      "debtor": "Mandan Deupur Nagarpalika",
+      "lastEdited": "2026-05-30T12:02:07.821Z"
+    },
+    {
+      "date": "2026-05-27",
+      "amount": 2183,
+      "debtor": "Worldlink Net",
+      "lastEdited": "2026-05-30T12:02:22.413Z"
+    },
+    {
+      "date": "2026-05-27",
+      "amount": 50000,
+      "debtor": "Aarthik Sahakari",
+      "lastEdited": "2026-05-30T12:03:18.957Z"
+    },
+    {
+      "date": "2026-05-27",
+      "amount": 90930,
+      "debtor": "Prem  Lama",
+      "lastEdited": "2026-05-30T12:03:36.125Z"
+    },
+    {
+      "date": "2026-05-27",
+      "amount": 53200,
+      "debtor": "Min Bahadur Basnet",
+      "lastEdited": "2026-05-30T12:04:07.405Z"
+    },
+    {
+      "date": "2026-05-27",
+      "amount": 61830,
+      "debtor": "Sange Lama",
+      "lastEdited": "2026-05-30T12:04:22.173Z"
+    },
+    {
+      "date": "2026-05-27",
+      "amount": 56700,
+      "debtor": "Hari Krishna Parajuli",
+      "lastEdited": "2026-05-30T12:04:52.109Z"
+    },
+    {
+      "date": "2026-05-27",
+      "amount": 44790,
+      "debtor": "Bijay Parajuli(4294)",
+      "lastEdited": "2026-05-30T12:05:10.877Z"
+    },
+    {
+      "date": "2026-05-27",
+      "amount": 50000,
+      "debtor": "Sanup (3805)",
+      "lastEdited": "2026-05-30T12:05:32.460Z"
+    },
+    {
+      "date": "2026-05-27",
+      "amount": 43660,
+      "debtor": "Melamchi Indrawati Hume Pipe Udhyog",
+      "lastEdited": "2026-05-30T12:05:54.061Z"
+    },
+    {
+      "date": "2026-05-27",
+      "amount": 17100,
+      "debtor": "Rajkumar",
+      "lastEdited": "2026-05-30T12:06:06.109Z"
+    },
+    {
+      "date": "2026-05-28",
+      "amount": 110000,
+      "debtor": "Tuk Prasad Cash",
+      "lastEdited": "2026-05-30T12:56:37.719Z"
+    },
+    {
+      "date": "2026-05-28",
+      "amount": 54538.3,
+      "debtor": "Tuk Prasad - Three Dimensional Builders",
+      "lastEdited": "2026-05-30T12:56:50.439Z"
+    },
+    {
+      "date": "2026-05-28",
+      "amount": 33900,
+      "debtor": "Joglal Shrestha",
+      "lastEdited": "2026-05-30T12:57:02.710Z"
+    },
+    {
+      "date": "2026-05-28",
+      "amount": 39602.5,
+      "debtor": "Melamchi Indrawati Hume Pipe Udhyog",
+      "lastEdited": "2026-05-30T12:57:16.839Z"
+    },
+    {
+      "date": "2026-05-28",
+      "amount": 39680,
+      "debtor": "Shib chaulagai",
+      "lastEdited": "2026-05-30T12:57:30.871Z"
+    },
+    {
+      "date": "2026-05-28",
+      "amount": 50000,
+      "debtor": "Aarthik Sahakari",
+      "lastEdited": "2026-05-30T12:57:43.014Z"
+    },
+    {
+      "date": "2026-05-28",
+      "amount": 22355,
+      "debtor": "Min Bahadur Basnet",
+      "lastEdited": "2026-05-30T12:57:52.887Z"
+    },
+    {
+      "date": "2026-05-28",
+      "amount": 1091.5,
+      "debtor": "Worldlink Net",
+      "lastEdited": "2026-05-30T12:58:28.230Z"
+    },
+    {
+      "date": "2026-05-28",
+      "amount": 141360,
+      "debtor": "Prem  Lama",
+      "lastEdited": "2026-05-30T12:58:44.102Z"
+    },
+    {
+      "date": "2026-05-28",
+      "amount": 42755,
+      "debtor": "Bijay Parajuli(4294)",
+      "lastEdited": "2026-05-30T12:59:03.670Z"
+    },
+    {
+      "date": "2026-05-28",
+      "amount": 54730,
+      "debtor": "Hari Krishna Parajuli",
+      "lastEdited": "2026-05-30T12:59:15.382Z"
+    },
+    {
+      "date": "2026-05-28",
+      "amount": 36400,
+      "debtor": "6838 Saila",
+      "lastEdited": "2026-05-30T12:59:24.662Z"
+    },
+    {
+      "date": "2026-05-28",
+      "amount": 41380,
+      "debtor": "Sange Lama",
+      "lastEdited": "2026-05-30T12:59:43.702Z"
+    },
+    {
+      "date": "2026-05-28",
+      "amount": 24700,
+      "debtor": "Krishna Pakhrin",
+      "lastEdited": "2026-05-30T12:59:57.735Z"
+    },
+    {
+      "date": "2026-05-28",
+      "amount": 22350,
+      "debtor": "Sanup (3805)",
+      "lastEdited": "2026-05-30T13:00:10.263Z"
+    },
+    {
+      "date": "2026-05-28",
+      "amount": 20700,
+      "debtor": "Binod(2807)",
+      "lastEdited": "2026-05-30T13:00:18.887Z"
+    },
+    {
+      "date": "2026-05-28",
+      "amount": 13580,
+      "debtor": "Bijaya Hokshe",
+      "lastEdited": "2026-05-30T13:00:29.447Z"
+    },
+    {
+      "date": "2026-05-29",
+      "amount": 90000,
+      "debtor": "Tuk Prasad Cash",
+      "lastEdited": "2026-05-30T13:19:17.575Z"
+    },
+    {
+      "date": "2026-05-29",
+      "amount": 18104,
+      "debtor": "Tuk Prasad - Three Dimensional Builders",
+      "lastEdited": "2026-05-30T13:19:24.599Z"
+    },
+    {
+      "date": "2026-05-29",
+      "amount": 44354.8,
+      "debtor": "Sandip Awale",
+      "lastEdited": "2026-05-30T13:19:35.751Z"
+    },
+    {
+      "date": "2026-05-29",
+      "amount": 60895,
+      "debtor": "Joglal Shrestha",
+      "lastEdited": "2026-05-30T13:19:48.886Z"
+    },
+    {
+      "date": "2026-05-29",
+      "amount": 25000,
+      "debtor": "Siri Dai",
+      "lastEdited": "2026-05-30T13:20:04.919Z"
+    },
+    {
+      "date": "2026-05-29",
+      "amount": 28300,
+      "debtor": "Gaurishankar Khanij Udhyog Pvt. Ltd",
+      "lastEdited": "2026-05-30T13:20:17.335Z"
+    },
+    {
+      "date": "2026-05-29",
+      "amount": 56035,
+      "debtor": "Shib chaulagai",
+      "lastEdited": "2026-05-30T13:20:26.903Z"
+    },
+    {
+      "date": "2026-05-29",
+      "amount": 77200,
+      "debtor": "Prem  Lama",
+      "lastEdited": "2026-05-30T13:20:38.263Z"
+    },
+    {
+      "date": "2026-05-29",
+      "amount": 29200,
+      "debtor": "Melamchi Indrawati Hume Pipe Udhyog",
+      "lastEdited": "2026-05-30T13:20:57.687Z"
+    },
+    {
+      "date": "2026-05-29",
+      "amount": 22870,
+      "debtor": "Rajkumar",
+      "lastEdited": "2026-05-30T13:21:18.551Z"
+    },
+    {
+      "date": "2026-05-29",
+      "amount": 55405,
+      "debtor": "Hari Krishna Parajuli",
+      "lastEdited": "2026-05-30T13:21:31.911Z"
+    },
+    {
+      "date": "2026-05-29",
+      "amount": 84925,
+      "debtor": "Sange Lama",
+      "lastEdited": "2026-05-30T13:21:48.839Z"
+    },
+    {
+      "date": "2026-05-29",
+      "amount": 42040,
+      "debtor": "Bijay Parajuli(4294)",
+      "lastEdited": "2026-05-30T13:22:16.039Z"
+    },
+    {
+      "date": "2026-05-29",
+      "amount": 13700,
+      "debtor": "Sanup (3805)",
+      "lastEdited": "2026-05-30T13:22:33.319Z"
+    },
+    {
+      "date": "2026-05-29",
+      "amount": 13578,
+      "debtor": "Bijaya Hokshe",
+      "lastEdited": "2026-05-30T13:22:49.959Z"
+    },
+    {
+      "date": "2026-05-30",
+      "amount": 100000,
+      "debtor": "Tuk Prasad Cash",
+      "lastEdited": "2026-05-31T09:18:19.502Z"
+    },
+    {
+      "date": "2026-05-30",
+      "amount": 80789.1,
+      "debtor": "Tuk Prasad - Three Dimensional Builders",
+      "lastEdited": "2026-05-31T09:18:29.004Z"
+    },
+    {
+      "date": "2026-05-30",
+      "amount": 37792.1,
+      "debtor": "Sandip Awale",
+      "lastEdited": "2026-05-31T09:18:39.964Z"
+    },
+    {
+      "date": "2026-05-30",
+      "amount": 25000,
+      "debtor": "Siri Dai",
+      "lastEdited": "2026-05-31T09:18:53.276Z"
+    },
+    {
+      "date": "2026-05-30",
+      "amount": 70055,
+      "debtor": "Joglal Shrestha",
+      "lastEdited": "2026-05-31T09:19:05.916Z"
+    },
+    {
+      "date": "2026-05-30",
+      "amount": 149358,
+      "debtor": "Prem  Lama",
+      "lastEdited": "2026-05-31T09:19:17.180Z"
+    },
+    {
+      "date": "2026-05-30",
+      "amount": 1000,
+      "debtor": "Sher Construction",
+      "lastEdited": "2026-05-31T09:19:32.988Z"
+    },
+    {
+      "date": "2026-05-30",
+      "amount": 35700,
+      "debtor": "Prem  Lama",
+      "lastEdited": "2026-05-31T09:19:42.348Z"
+    },
+    {
+      "date": "2026-05-30",
+      "amount": 55545,
+      "debtor": "Min Bahadur Basnet",
+      "lastEdited": "2026-05-31T09:19:58.956Z"
+    },
+    {
+      "date": "2026-05-30",
+      "amount": 22630,
+      "debtor": "Mandan Deupur Nagarpalika",
+      "lastEdited": "2026-05-31T09:20:21.180Z"
+    },
+    {
+      "date": "2026-05-30",
+      "amount": 3056.2,
+      "debtor": "Worldlink Net",
+      "lastEdited": "2026-05-31T09:20:33.484Z"
+    },
+    {
+      "date": "2026-05-30",
+      "amount": 27360,
+      "debtor": "Krishna Pakhrin",
+      "lastEdited": "2026-05-31T09:20:52.956Z"
+    },
+    {
+      "date": "2026-05-30",
+      "amount": 55925,
+      "debtor": "Hari Krishna Parajuli",
+      "lastEdited": "2026-05-31T09:21:09.212Z"
+    },
+    {
+      "date": "2026-05-30",
+      "amount": 61880,
+      "debtor": "Sange Lama",
+      "lastEdited": "2026-05-31T09:21:24.572Z"
+    },
+    {
+      "date": "2026-05-30",
+      "amount": 25700,
+      "debtor": "6838 Saila",
+      "lastEdited": "2026-05-31T09:21:34.364Z"
+    },
+    {
+      "date": "2026-05-30",
+      "amount": 45130,
+      "debtor": "Bijay Parajuli(4294)",
+      "lastEdited": "2026-05-31T09:21:45.868Z"
+    },
+    {
+      "date": "2026-05-30",
+      "amount": 21700,
+      "debtor": "Binod(2807)",
+      "lastEdited": "2026-05-31T09:22:00.076Z"
+    },
+    {
+      "date": "2026-05-30",
+      "amount": 25850,
+      "debtor": "Bhanja(8307)",
+      "lastEdited": "2026-05-31T09:22:47.388Z"
+    },
+    {
+      "date": "2026-05-31",
+      "amount": 50000,
+      "debtor": "Tuk Prasad Cash",
+      "lastEdited": "2026-06-01T07:24:19.811Z"
+    },
+    {
+      "date": "2026-05-31",
+      "amount": 12966.9,
+      "debtor": "Tuk Prasad - Three Dimensional Builders",
+      "lastEdited": "2026-06-01T07:24:44.819Z"
+    },
+    {
+      "date": "2026-05-31",
+      "amount": 12446.5,
+      "debtor": "Sandip Awale",
+      "lastEdited": "2026-06-01T07:24:58.819Z"
+    },
+    {
+      "date": "2026-05-31",
+      "amount": 20430,
+      "debtor": "Joglal Shrestha",
+      "lastEdited": "2026-06-01T07:25:39.762Z"
+    },
+    {
+      "date": "2026-05-31",
+      "amount": 48225,
+      "debtor": "Shib chaulagai",
+      "lastEdited": "2026-06-01T07:25:50.099Z"
+    },
+    {
+      "date": "2026-05-31",
+      "amount": 13578,
+      "debtor": "Melamchi Indrawati Hume Pipe Udhyog",
+      "lastEdited": "2026-06-01T07:26:50.035Z"
+    },
+    {
+      "date": "2026-05-31",
+      "amount": 25000,
+      "debtor": "Siri Dai",
+      "lastEdited": "2026-06-01T07:27:34.115Z"
+    },
+    {
+      "date": "2026-05-31",
+      "amount": 57200,
+      "debtor": "Prem  Lama",
+      "lastEdited": "2026-06-01T07:27:44.515Z"
+    },
+    {
+      "date": "2026-05-31",
+      "amount": 26200,
+      "debtor": "Min Bahadur Basnet",
+      "lastEdited": "2026-06-01T07:28:27.987Z"
+    },
+    {
+      "date": "2026-05-31",
+      "amount": 42500,
+      "debtor": "Bijay Parajuli(4294)",
+      "lastEdited": "2026-06-01T07:29:01.779Z"
+    },
+    {
+      "date": "2026-05-31",
+      "amount": 20000,
+      "debtor": "Rajkumar",
+      "lastEdited": "2026-06-01T07:29:14.931Z"
+    },
+    {
+      "date": "2026-05-31",
+      "amount": 52485,
+      "debtor": "Melamchi Indrawati Hume Pipe Udhyog",
+      "lastEdited": "2026-06-01T07:29:51.155Z"
+    },
+    {
+      "date": "2026-05-31",
+      "amount": 13578,
+      "debtor": "Bijaya Hokshe",
+      "lastEdited": "2026-06-01T07:30:06.035Z"
+    },
+    {
+      "date": "2026-05-31",
+      "amount": 12560,
+      "debtor": "Bhanja(8307)",
+      "lastEdited": "2026-06-01T07:30:29.971Z"
+    },
+    {
+      "date": "2026-05-31",
+      "amount": 40700,
+      "debtor": "Hari Krishna Parajuli",
+      "lastEdited": "2026-06-01T07:30:59.555Z"
+    },
+    {
+      "date": "2026-05-31",
+      "amount": 45250,
+      "debtor": "Krishna Pakhrin",
+      "lastEdited": "2026-06-01T07:31:11.235Z"
+    },
+    {
+      "date": "2026-06-01",
+      "amount": 25345.6,
+      "debtor": "Tuk Prasad - Three Dimensional Builders",
+      "lastEdited": "2026-06-02T07:34:58.502Z"
+    },
+    {
+      "date": "2026-06-01",
+      "amount": 20000,
+      "debtor": "Siri Dai",
+      "lastEdited": "2026-06-02T07:44:37.028Z"
+    },
+    {
+      "date": "2026-06-01",
+      "amount": 81725,
+      "debtor": "Joglal Shrestha",
+      "lastEdited": "2026-06-02T07:45:18.116Z"
+    },
+    {
+      "date": "2026-06-01",
+      "amount": 9957.2,
+      "debtor": "Chautara Malpot Karyalaya",
+      "lastEdited": "2026-06-02T07:46:05.028Z"
+    },
+    {
+      "date": "2026-06-01",
+      "amount": 24110,
+      "debtor": "Shib chaulagai",
+      "lastEdited": "2026-06-02T07:48:12.932Z"
+    },
+    {
+      "date": "2026-06-01",
+      "amount": 199144,
+      "debtor": "Prem  Lama",
+      "lastEdited": "2026-06-02T07:48:28.388Z"
+    },
+    {
+      "date": "2026-06-01",
+      "amount": 11315,
+      "debtor": "Ram Prasad Sapkota",
+      "lastEdited": "2026-06-02T07:54:37.565Z"
+    },
+    {
+      "date": "2026-06-01",
+      "amount": 5675.8,
+      "debtor": "Melamchi Indrawati Hume Pipe Udhyog",
+      "lastEdited": "2026-06-02T07:54:58.740Z"
+    },
+    {
+      "date": "2026-06-01",
+      "amount": 50000,
+      "debtor": "Aarthik Sahakari",
+      "lastEdited": "2026-06-02T07:55:19.828Z"
+    },
+    {
+      "date": "2026-06-01",
+      "amount": 79070,
+      "debtor": "Prem  Lama",
+      "lastEdited": "2026-06-02T07:55:38.564Z"
+    },
+    {
+      "date": "2026-06-01",
+      "amount": 10500,
+      "debtor": "Min Bahadur Basnet",
+      "lastEdited": "2026-06-02T07:55:51.508Z"
+    },
+    {
+      "date": "2026-06-01",
+      "amount": 58705,
+      "debtor": "Hari Krishna Parajuli",
+      "lastEdited": "2026-06-02T07:56:31.796Z"
+    },
+    {
+      "date": "2026-06-01",
+      "amount": 108245,
+      "debtor": "Sange Lama",
+      "lastEdited": "2026-06-02T07:56:55.236Z"
+    },
+    {
+      "date": "2026-06-01",
+      "amount": 43500,
+      "debtor": "Bijay Parajuli(4294)",
+      "lastEdited": "2026-06-02T07:57:12.037Z"
+    },
+    {
+      "date": "2026-06-01",
+      "amount": 27410,
+      "debtor": "Rajkumar",
+      "lastEdited": "2026-06-02T07:57:26.036Z"
+    },
+    {
+      "date": "2026-06-01",
+      "amount": 21750,
+      "debtor": "Binod(2807)",
+      "lastEdited": "2026-06-02T07:57:36.788Z"
+    },
+    {
+      "date": "2026-06-01",
+      "amount": 85994,
+      "debtor": "Sandip Awale",
+      "lastEdited": "2026-06-02T07:58:07.604Z"
+    },
+    {
+      "date": "2026-06-01",
+      "amount": 20047,
+      "debtor": "Mandan Deupur Nagarpalika",
+      "lastEdited": "2026-06-02T07:58:21.548Z"
+    },
+    {
+      "date": "2026-06-02",
+      "amount": 122654.6,
+      "debtor": "Tuk Prasad - Three Dimensional Builders",
+      "lastEdited": "2026-06-04T08:18:15.174Z"
+    },
+    {
+      "date": "2026-06-02",
+      "amount": 28900,
+      "debtor": "Ram Prasad Sapkota",
+      "lastEdited": "2026-06-04T08:18:36.517Z"
+    },
+    {
+      "date": "2026-06-02",
+      "amount": 17100,
+      "debtor": "Shib chaulagai",
+      "lastEdited": "2026-06-04T08:18:46.293Z"
+    },
+    {
+      "date": "2026-06-02",
+      "amount": 13578,
+      "debtor": "Melamchi Indrawati Hume Pipe Udhyog",
+      "lastEdited": "2026-06-04T08:18:55.925Z"
+    },
+    {
+      "date": "2026-06-02",
+      "amount": 40000,
+      "debtor": "Siri Dai",
+      "lastEdited": "2026-06-04T08:19:07.605Z"
+    },
+    {
+      "date": "2026-06-02",
+      "amount": 23900,
+      "debtor": "Joglal Shrestha",
+      "lastEdited": "2026-06-04T08:19:17.957Z"
+    },
+    {
+      "date": "2026-06-02",
+      "amount": 27156,
+      "debtor": "Sandip Awale",
+      "lastEdited": "2026-06-04T08:19:25.925Z"
+    },
+    {
+      "date": "2026-06-02",
+      "amount": 49333.4,
+      "debtor": "Sher Construction",
+      "lastEdited": "2026-06-04T08:19:44.805Z"
+    },
+    {
+      "date": "2026-06-02",
+      "amount": 85600,
+      "debtor": "Prem  Lama",
+      "lastEdited": "2026-06-04T08:19:58.245Z"
+    },
+    {
+      "date": "2026-06-02",
+      "amount": 75943.1,
+      "debtor": "Mandan Deupur Nagarpalika",
+      "lastEdited": "2026-06-04T08:20:12.149Z"
+    },
+    {
+      "date": "2026-06-02",
+      "amount": 63545,
+      "debtor": "Hari Krishna Parajuli",
+      "lastEdited": "2026-06-04T08:20:29.525Z"
+    },
+    {
+      "date": "2026-06-02",
+      "amount": 22650,
+      "debtor": "Krishna Pakhrin",
+      "lastEdited": "2026-06-04T08:20:41.189Z"
+    },
+    {
+      "date": "2026-06-02",
+      "amount": 38300,
+      "debtor": "Bijay Parajuli(4294)",
+      "lastEdited": "2026-06-04T08:20:54.245Z"
+    },
+    {
+      "date": "2026-06-02",
+      "amount": 67390,
+      "debtor": "Min Bahadur Basnet",
+      "lastEdited": "2026-06-04T08:21:03.077Z"
+    }
+  ],
+  "lockedDates": [
+    "2026-05-14",
+    "2026-05-15",
+    "2026-05-17",
+    "2026-05-18",
+    "2026-05-19",
+    "2026-05-20",
+    "2026-05-21",
+    "2026-05-22",
+    "2026-05-23",
+    "2026-05-24",
+    "2026-05-25",
+    "2026-05-26",
+    "2026-05-27",
+    "2026-05-28",
+    "2026-05-29",
+    "2026-05-30",
+    "2026-06-01",
+    "2026-06-02",
+    "2026-06-03",
+    "2026-06-06",
+    "2026-05-31"
+  ],
+  "nocPayments": [],
+  "withdrawals": [],
+  "expensesList": [
+    {
+      "date": "2026-05-14",
+      "amount": 15400,
+      "category": "2246 Tranker Transportation",
+      "lastEdited": "2026-05-26T04:11:42.970Z"
+    },
+    {
+      "date": "2026-05-14",
+      "amount": 1596,
+      "category": "Insurance Direct",
+      "lastEdited": "2026-05-26T04:11:42.970Z"
+    },
+    {
+      "date": "2026-05-14",
+      "amount": 16745,
+      "category": "2246-Fuel",
+      "lastEdited": "2026-05-26T04:11:42.970Z"
+    },
+    {
+      "date": "2026-05-14",
+      "amount": 126000,
+      "category": "Salary-Staff",
+      "lastEdited": "2026-05-26T04:11:42.970Z"
+    },
+    {
+      "date": "2026-05-14",
+      "amount": 200,
+      "category": "Ground Cleaning",
+      "lastEdited": "2026-05-26T04:11:42.970Z"
+    },
+    {
+      "date": "2026-05-14",
+      "amount": 1091.5,
+      "category": "Bike Fuel Expenses",
+      "lastEdited": "2026-05-26T04:11:42.970Z"
+    },
+    {
+      "date": "2026-05-14",
+      "amount": -12000,
+      "category": "2246-Collection",
+      "lastEdited": "2026-05-26T04:11:42.970Z"
+    },
+    {
+      "date": "2026-05-15",
+      "amount": 3850,
+      "category": "Transportation-Thankot",
+      "lastEdited": {
+        "date": "2026-05-24T09:33:53.985Z",
+        "user": "edited"
+      }
+    },
+    {
+      "date": "2026-05-15",
+      "amount": 398,
+      "category": "Insurance Direct",
+      "lastEdited": "2026-05-26T04:11:42.970Z"
+    },
+    {
+      "date": "2026-05-15",
+      "amount": 14250,
+      "category": "2246 Tranker Transportation",
+      "lastEdited": {
+        "date": "2026-05-24T09:33:45.461Z",
+        "user": "edited"
+      }
+    },
+    {
+      "date": "2026-05-15",
+      "amount": 1202,
+      "category": "Insurance Direct",
+      "lastEdited": "2026-05-26T04:11:42.970Z"
+    },
+    {
+      "date": "2026-05-15",
+      "amount": -12000,
+      "category": "2246-Collection",
+      "lastEdited": "2026-05-26T04:11:42.970Z"
+    },
+    {
+      "date": "2026-05-16",
+      "amount": 2263,
+      "category": "Generator Fuel Expense",
+      "lastEdited": {
+        "date": "2026-05-25T16:19:55.917Z",
+        "user": "edited"
+      }
+    },
+    {
+      "date": "2026-05-16",
+      "amount": 14060,
+      "category": "Office Expenses",
+      "lastEdited": "2026-05-26T04:11:42.970Z"
+    },
+    {
+      "date": "2026-05-18",
+      "amount": 15400,
+      "category": "vehicles 2246",
+      "lastEdited": "2026-05-26T04:11:42.970Z"
+    },
+    {
+      "date": "2026-05-18",
+      "amount": 1596,
+      "category": "Insurance Direct",
+      "lastEdited": "2026-05-26T04:11:42.970Z"
+    },
+    {
+      "date": "2026-05-18",
+      "amount": 5160,
+      "category": "Vehicle Rental",
+      "lastEdited": "2026-05-26T04:11:42.970Z"
+    },
+    {
+      "date": "2026-05-18",
+      "amount": 397,
+      "category": "Insurance Direct",
+      "lastEdited": "2026-05-26T04:11:42.970Z"
+    },
+    {
+      "date": "2026-05-18",
+      "amount": 5100,
+      "category": "Repair",
+      "lastEdited": "2026-05-26T04:11:42.970Z"
+    },
+    {
+      "date": "2026-05-18",
+      "amount": 15400,
+      "category": "Vehicle 974 Rental",
+      "lastEdited": "2026-05-26T04:11:42.970Z"
+    },
+    {
+      "date": "2026-05-18",
+      "amount": -12000,
+      "category": "2246 Tranker Transportation",
+      "lastEdited": "2026-05-26T04:11:42.970Z"
+    },
+    {
+      "date": "2026-05-19",
+      "amount": 15400,
+      "category": "vehicles 2246",
+      "lastEdited": "2026-05-26T04:11:42.970Z"
+    },
+    {
+      "date": "2026-05-19",
+      "amount": 1596,
+      "category": "Insurance Direct",
+      "lastEdited": "2026-05-26T04:11:42.970Z"
+    },
+    {
+      "date": "2026-05-19",
+      "amount": 15400,
+      "category": "Vehicle 974 Rental",
+      "lastEdited": "2026-05-26T04:11:42.970Z"
+    },
+    {
+      "date": "2026-05-19",
+      "amount": -12000,
+      "category": "2246-Collection",
+      "lastEdited": "2026-05-26T04:11:42.970Z"
+    },
+    {
+      "date": "2026-05-20",
+      "amount": 5740,
+      "category": "Kavre Association Expenses",
+      "lastEdited": "2026-05-26T04:11:42.970Z"
+    },
+    {
+      "date": "2026-05-20",
+      "amount": 15492,
+      "category": "4693 vehicle Rental",
+      "lastEdited": "2026-05-26T04:11:42.970Z"
+    },
+    {
+      "date": "2026-05-20",
+      "amount": 15400,
+      "category": "Vehicle 974 Rental",
+      "lastEdited": "2026-05-26T04:11:42.970Z"
+    },
+    {
+      "date": "2026-05-20",
+      "amount": 1596,
+      "category": "Insurance Direct",
+      "lastEdited": "2026-05-26T04:11:42.970Z"
+    },
+    {
+      "date": "2026-05-20",
+      "amount": 1587,
+      "category": "Insurance Direct",
+      "lastEdited": "2026-05-26T04:11:42.970Z"
+    },
+    {
+      "date": "2026-05-21",
+      "amount": 15400,
+      "category": "Transportation-Thankot",
+      "lastEdited": {
+        "date": "2026-05-23T10:19:58.193Z",
+        "user": "edited"
+      }
+    },
+    {
+      "date": "2026-05-21",
+      "amount": 1596,
+      "category": "Insurance Direct",
+      "lastEdited": "2026-05-26T04:11:42.970Z"
+    },
+    {
+      "date": "2026-05-21",
+      "amount": 2263,
+      "category": "Generator Fuel Expense",
+      "lastEdited": {
+        "date": "2026-05-23T10:19:48.387Z",
+        "user": "edited"
+      }
+    },
+    {
+      "date": "2026-05-22",
+      "amount": 15400,
+      "category": "2246 Tranker Transportation",
+      "lastEdited": {
+        "date": "2026-05-23T09:23:05.033Z",
+        "user": "edited"
+      }
+    },
+    {
+      "date": "2026-05-22",
+      "amount": 1596,
+      "category": "Insurance Direct",
+      "lastEdited": "2026-05-26T04:11:42.970Z"
+    },
+    {
+      "date": "2026-05-22",
+      "amount": 15400,
+      "category": "Transportation-Thankot",
+      "lastEdited": {
+        "date": "2026-05-23T09:23:23.221Z",
+        "user": "edited"
+      }
+    },
+    {
+      "date": "2026-05-22",
+      "amount": 1529,
+      "category": "Insurance Direct",
+      "lastEdited": "2026-05-26T04:11:42.970Z"
+    },
+    {
+      "date": "2026-05-22",
+      "amount": 10320,
+      "category": "Transportation-Thankot",
+      "lastEdited": {
+        "date": "2026-05-23T09:23:31.910Z",
+        "user": "edited"
+      }
+    },
+    {
+      "date": "2026-05-22",
+      "amount": 1065,
+      "category": "Insurance Direct",
+      "lastEdited": "2026-05-26T04:11:42.970Z"
+    },
+    {
+      "date": "2026-05-22",
+      "amount": 1341,
+      "category": "Provision For VAT",
+      "lastEdited": "2026-05-26T04:11:42.970Z"
+    },
+    {
+      "date": "2026-05-22",
+      "amount": 300000,
+      "category": "Tax & VAT Expense",
+      "lastEdited": "2026-05-26T04:11:42.970Z"
+    },
+    {
+      "date": "2026-05-22",
+      "amount": 1131.5,
+      "category": "Generator Fuel Expense",
+      "lastEdited": {
+        "date": "2026-05-23T09:23:41.610Z",
+        "user": "edited"
+      }
+    },
+    {
+      "date": "2026-05-22",
+      "amount": -12000,
+      "category": "2246-Collection",
+      "lastEdited": "2026-05-26T04:11:42.970Z"
+    },
+    {
+      "date": "2026-05-16",
+      "amount": 2183,
+      "category": "Bike Fuel Expenses",
+      "lastEdited": {
+        "date": "2026-05-25T16:58:46.905Z",
+        "user": "added"
+      }
+    },
+    {
+      "date": "2026-05-23",
+      "amount": 1131.5,
+      "category": "Jenerator Fuel Exp.",
+      "lastEdited": "2026-05-26T10:26:40.114Z"
+    },
+    {
+      "date": "2026-05-25",
+      "amount": 15400,
+      "category": "vehicles 2246",
+      "lastEdited": "2026-05-26T12:25:14.860Z"
+    },
+    {
+      "date": "2026-05-25",
+      "amount": 1596,
+      "category": "Insurance Direct",
+      "lastEdited": "2026-05-26T12:25:26.973Z"
+    },
+    {
+      "date": "2026-05-25",
+      "amount": 43905,
+      "category": "2246-Fuel",
+      "lastEdited": "2026-05-26T12:25:39.564Z"
+    },
+    {
+      "date": "2026-05-25",
+      "amount": 16005,
+      "category": "Electricity Expenses",
+      "lastEdited": "2026-05-26T12:25:54.236Z"
+    },
+    {
+      "date": "2026-05-25",
+      "amount": 2360,
+      "category": "Water Expenses",
+      "lastEdited": "2026-05-26T12:26:09.132Z"
+    },
+    {
+      "date": "2026-05-25",
+      "amount": -12000,
+      "category": "2246-Collection",
+      "lastEdited": "2026-05-26T12:27:04.156Z"
+    },
+    {
+      "date": "2026-05-26",
+      "amount": 15400,
+      "category": "Vehicle 974 Rental",
+      "lastEdited": "2026-05-30T10:24:41.964Z"
+    },
+    {
+      "date": "2026-05-26",
+      "amount": 1596,
+      "category": "Insurance Direct",
+      "lastEdited": "2026-05-30T10:24:53.500Z"
+    },
+    {
+      "date": "2026-05-26",
+      "amount": 15400,
+      "category": "vehicles 2246",
+      "lastEdited": "2026-05-30T10:25:13.196Z"
+    },
+    {
+      "date": "2026-05-26",
+      "amount": 1131.5,
+      "category": "Jenerator Fuel Exp.",
+      "lastEdited": "2026-05-30T10:25:38.860Z"
+    },
+    {
+      "date": "2026-05-26",
+      "amount": -12000,
+      "category": "2246-Collection",
+      "lastEdited": "2026-05-30T10:26:00.076Z"
+    },
+    {
+      "date": "2026-05-27",
+      "amount": 15400,
+      "category": "vehicles 2246",
+      "lastEdited": "2026-05-30T12:07:05.693Z"
+    },
+    {
+      "date": "2026-05-27",
+      "amount": 1596,
+      "category": "Insurance Direct",
+      "lastEdited": "2026-05-30T12:07:14.653Z"
+    },
+    {
+      "date": "2026-05-27",
+      "amount": -12000,
+      "category": "2246-Collection",
+      "lastEdited": "2026-05-30T12:07:28.973Z"
+    },
+    {
+      "date": "2026-05-28",
+      "amount": 15400,
+      "category": "vehicles 2246",
+      "lastEdited": "2026-05-30T13:03:04.439Z"
+    },
+    {
+      "date": "2026-05-28",
+      "amount": 1596,
+      "category": "Insurance Direct",
+      "lastEdited": "2026-05-30T13:03:15.734Z"
+    },
+    {
+      "date": "2026-05-28",
+      "amount": -12000,
+      "category": "2246-Collection",
+      "lastEdited": "2026-05-30T13:03:28.519Z"
+    },
+    {
+      "date": "2026-05-29",
+      "amount": 15400,
+      "category": "vehicles 2246",
+      "lastEdited": "2026-05-30T13:24:50.951Z"
+    },
+    {
+      "date": "2026-05-29",
+      "amount": 1596,
+      "category": "Insurance Direct",
+      "lastEdited": "2026-05-30T13:25:04.343Z"
+    },
+    {
+      "date": "2026-05-29",
+      "amount": 35305,
+      "category": "2246-Fuel",
+      "lastEdited": "2026-05-30T13:25:19.590Z"
+    },
+    {
+      "date": "2026-05-29",
+      "amount": 500,
+      "category": "Repair and Maintenance",
+      "lastEdited": "2026-05-30T13:25:34.647Z"
+    },
+    {
+      "date": "2026-05-29",
+      "amount": -12000,
+      "category": "2246-Collection",
+      "lastEdited": "2026-05-30T13:25:47.271Z"
+    },
+    {
+      "date": "2026-05-31",
+      "amount": 1131.5,
+      "category": "Jenerator Fuel Exp.",
+      "lastEdited": "2026-06-01T07:31:30.467Z"
+    },
+    {
+      "date": "2026-06-01",
+      "amount": 15400,
+      "category": "Vehicle 974 Rental",
+      "lastEdited": "2026-06-02T08:01:13.172Z"
+    },
+    {
+      "date": "2026-06-01",
+      "amount": 1596,
+      "category": "Insurance Direct",
+      "lastEdited": "2026-06-02T08:01:26.980Z"
+    },
+    {
+      "date": "2026-06-01",
+      "amount": 15400,
+      "category": "vehicles 2246",
+      "lastEdited": "2026-06-02T08:01:45.844Z"
+    },
+    {
+      "date": "2026-06-01",
+      "amount": -12000,
+      "category": "2246-Collection",
+      "lastEdited": "2026-06-02T08:16:23.668Z"
+    },
+    {
+      "date": "2026-06-02",
+      "amount": 15400,
+      "category": "vehicles 2246",
+      "lastEdited": "2026-06-04T08:22:39.333Z"
+    },
+    {
+      "date": "2026-06-02",
+      "amount": 1596,
+      "category": "Insurance Direct",
+      "lastEdited": "2026-06-04T08:22:50.517Z"
+    },
+    {
+      "date": "2026-06-02",
+      "amount": 15400,
+      "category": "Vehicle 974 Rental",
+      "lastEdited": "2026-06-04T08:22:59.493Z"
+    },
+    {
+      "date": "2026-06-02",
+      "amount": 1000,
+      "category": "Repair and Maintenance",
+      "lastEdited": "2026-06-04T08:23:54.437Z"
+    }
+  ],
+  "_lastSyncFrom": "React_Phatkeshwari_Ledger_3_0",
+  "currentInputs": {
+    "dieselRate": 226.3,
+    "petrolRate": 218.3,
+    "currentDate": "2026-05-15",
+    "initialBank": 1246117.63,
+    "initialCash": 963179.96,
+    "openingBank": 738999.5699999998,
+    "openingCash": 651690.52,
+    "outDieselLtr": 0,
+    "outPetrolLtr": 0,
+    "initialDiesel": 25184,
+    "initialPetrol": 10332,
+    "initialNocDebt": 2433839.83,
+    "actualStartDate": "2026-05-14",
+    "initialNozzleMeters": {
+      "Diesel I": 925719,
+      "Petrol I": 1328664,
+      "Diesel II": 6901885,
+      "Petrol II": 1780996,
+      "Diesel III": 4932858
+    }
+  },
+  "expenseCategories": [
+    "Bike Fuel Expenses",
+    "Fuel Expenses- Panchkhal Chauki",
+    "Generator Fuel Expense",
+    "Interest and Bank Charges",
+    "Bank Charges",
+    "Interest Expenses RBB",
+    "Interest HP Loan",
+    "Int Income/Expense",
+    "Int Bank Loan",
+    "Int From Partners",
+    "Motorcycle Fuel",
+    "Renewal Expenses",
+    "Banijya Bank Expenses",
+    "Naptole Expenses",
+    "Registration Expense -Ward Office",
+    "Renewal Charge",
+    "Renewal Expenses-Software",
+    "Renewal NOC",
+    "Ward Registration and Rental Tax",
+    "Salary",
+    "Consulting Charges",
+    "Dashain Allowance",
+    "Dinesh Tamang- Salary(Thankot)",
+    "Ground Cleaning",
+    "Provident Fund",
+    "Salary-Staff",
+    "Tranker-Salary",
+    "Tax & VAT Expense",
+    "Advance Tax",
+    "Dividend Tax",
+    "Full Audit Expenses",
+    "Full Audit Tax",
+    "Income Tax",
+    "Income Tax and TDS",
+    "Income Tax-Party Tds",
+    "SST",
+    "Tax&Vat Mandan",
+    "Tds Done by Party",
+    "TDS Expense",
+    "TDS on Audit Fee",
+    "TDS on Rent",
+    "TDS on Salary",
+    "VAT Expense",
+    "Vat Vsewa",
+    "Audit Expense",
+    "Bike Expenses",
+    "Breakfast Expenses",
+    "Cctv",
+    "Dashain/Tihar/bishwo Puja",
+    "Depreciation Expenses A/c",
+    "Dispenser Pump",
+    "Donation Expenses",
+    "Electricity Expenses",
+    "Fuel Expenses- Hari Lama",
+    "Internet Expenses",
+    "Kavre Association Expenses",
+    "Medical Expenses",
+    "Mess Expenses",
+    "Office Expenses",
+    "Other Expenses",
+    "Other Insurance",
+    "Petrol Loss",
+    "Provision For VAT",
+    "Pump Insurance",
+    "Repair",
+    "Repair and Maintenance",
+    "Software",
+    "Stationery Expense",
+    "Thankot Kharcha",
+    "Vat Expenses-Kamakhya",
+    "Water Expenses",
+    "Water Pump",
+    "2246-Collection",
+    "2246-Expenses",
+    "2246-Fuel",
+    "Tranker Insurance",
+    "Interest Income",
+    "Other Income",
+    "Rental Income",
+    "TDS Income",
+    "2246 Tranker Transportation",
+    "Transportation-Thankot",
+    "Insurance Direct",
+    "Meter Test",
+    "Purchase",
+    "Purchase Diesel",
+    "Purchase Petrol",
+    "Sales Accounts",
+    "Vittartha Sewa Pvt. Ltd.",
+    "Diesel Sales",
+    "Diesel Sales (Out of Nozol)",
+    "Petrol Sales",
+    "Petrol Sales (Out Of Nozol)",
+    "Sales",
+    "3333 Vehicles ",
+    "vehicles 333",
+    "Vehicles 3333",
+    "vehicles 2246",
+    "Insurance ",
+    "Jenerator Fuel ",
+    "Jenerator Fuel Exp.",
+    "Vehicles ",
+    "   Vehicles ",
+    "Vehicles Tanker  ",
+    " Out of Vehicle ",
+    "Vehicles collection",
+    "Vehicle Rental",
+    "Vehicle 974 Rental",
+    "4693 vehicle Rental",
+    "3037 Vehicles Rental"
+  ]
+}
